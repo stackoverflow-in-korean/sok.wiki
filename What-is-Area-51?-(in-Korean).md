@@ -47,7 +47,7 @@ A good Q&A site needs a lot of people to support it, so users are asked to invit
 
   1. **해당 사이트를 팔로우하고 커뮤니티 구축에 참여해라!** "정의(Definition)" 단계에서 제안된 사이트에 관심이 간다면 "Follow It!" 링크를 클릭해라. 가상의 질문을 제안하고 해당 질문이 사이트에 적합한 질문인지 투표하면서 커뮤티티를 만든다. 해당 질문이 좋다면 upvote를 누르고 좋지않다면 downvote를 누르고 사이트에 적합하지 않다면 해당 질문을 닫을 수 있다. 사이트에 질문하고 싶은 내용이나 답변을 보고 싶은 질문을 제안하고 다른 사람이 올린 질문에 댓글을 달고 투표를 한다. 주제 영역을 구체화하는 질문을 최소 40개 모으는 것이 목표다. 최소 40개의 질문이 10 투표점수(up - down)를 가지면 제안된 사이트를 "정의됨(defined)"으로 간주한다.
 
-  각 질문을 개선하고 의견을 말하려고 댓글을 달 수 있다. 제안된 사이트에 대해새 좀 더 많은 토론을 할 수 있도록 별도의 Discussion Zone을 제공한다. 새로운 토론을 시작하려면 제안된 사이트 상단에서 "create new discussion" 링크를 클릭해라.
+  각 질문을 개선하고 의견을 말하려고 댓글을 달 수 있다. 제안된 사이트에 대해서 좀 더 많은 토론을 할 수 있도록 별도의 Discussion Zone을 제공한다. 새로운 토론을 시작하려면 제안된 사이트 상단에서 "create new discussion" 링크를 클릭해라.
 
   사이트가 다음 마일스톤으로 넘어갈 때마다 사용자에게 알려줄 것이다. 사이트의 정의가 완료되고 잠재적인 사용자가 충분히 갖춰지면 사이트는 "Commitment"단계로 넘어간다. 제안된 사이트에 팔로워가 없다면 사이트는 만들어지지 않을 것이다.
 
@@ -69,7 +69,7 @@ If your area of expertise doesn't already have a Stack Exchange site, propose it
 The creation of Stack Exchange sites is a democratic, community-driven process. That does not mean the majority of Area 51 users have to love your site idea. It simply means you have to recruit a community of users large enough so that questions get good answers quickly. Reach out to other experts to build support for your site; bloggers, enthusiasts, and support groups can all benefit from a world-class, canonical collection of expert answers to the hardest questions.
 
 ## 어떻게 새로운 사이트를 시작하는가?
-당신의 전문역역이 Stack Exchange 사이트에 없다면 제안을 해라! Stack Exchange 사이트는 자유롭게 생성하고 사용할 수 있다. 자주 확인하고 질문을 올리고 답변하는 열정이고 헌신적인 전문가 그룹만 있으면 된다.
+당신의 전문영역이 Stack Exchange 사이트에 없다면 제안을 해라! Stack Exchange 사이트는 자유롭게 생성하고 사용할 수 있다. 자주 확인하고 질문을 올리고 답변하는 열정이고 헌신적인 전문가 그룹만 있으면 된다.
 
 Stack Exchange 사이트는 민주적인 커뮤니티 기반의 과정으로 통해서 만들어졌다. 그렇다고 Area 51의 사용자 대부분이 당신이 제안한 아이디어를 좋아할 것이라는 의미는 아니고 질문에 좋은 답변이 금방 달리려면 충분한 규모의 사용자 커뮤니티를 가져야 한다는 의미다. 당신의 사이트를 함게 만들 전문가들을 모아라. 블로거, 열정적인 사람들 지원자 그룹은 어려운 질문들에 대답을 하는 전세계의 권인이있는 전문가들의 도움을 얻을 수 있다.
 
@@ -102,7 +102,7 @@ Creating a Stack Exchange site is free. Using a Stack Exchange site is free. The
 
 ## Stack Exchange의 비용은?
 
-Stack Exchange 사이트를 만다는 것은 무료다. Stack Exchange 사이트를 사용하는 것도 무료다. 크리에이티브 커먼즈 라이센스를 통해서 영원이 질문과 답변에 자유롭게 접근하고 사용(재사용)하고(출처와 함께) 공유할 수 있다는 것을 보장한다.
+Stack Exchange 사이트를 만드는 것은 무료다. Stack Exchange 사이트를 사용하는 것도 무료다. 크리에이티브 커먼즈 라이센스를 통해서 영원이 질문과 답변에 자유롭게 접근하고 사용(재사용)하고(출처와 함께) 공유할 수 있다는 것을 보장한다.
 
 
 ## Do you offer "white-label" or subscription hosting for Stack Exchange sites?
@@ -176,7 +176,7 @@ You can only create **5** questions per proposal, to encourage you to narrow dow
 
 사이트에 올라온 질문이 커뮤니티의 성격을 나타낸다. 전문가를 모으려면 사람들이 사이트에 다른 Q&A 사이트에서도 찾을수 있는 기본적인 질문이 아니라 아주 흥미롭고 도전적인 질문을 해야 한다. 해당 사이트가 전문적인 사이트로 만드는 것이 목표다.
 
-  - **실제적이고 전문직인 질문을 올려라**
+  - **실제적이고 전문적인 질문을 올려라**
 
   배관공들이 Plumber Overflow를 보았을 때 "이건 나를 위한 사이트야!"라고 느끼는 순간을 알기 바란다. 배관 사이트에 배관에 대한 200개의 쉬운 질문이 있고 배광공들은 다른 사이트에서 100번은 받은 질문이다. "배수관을 어떻게 뚫나요?"같은 질문이 아니라 1/2" 갤브 50 피트 파이프에 2.5 GPM으로 달린다면 마찰손실로 어느 정도의 psi를 잃는가?"같은 질문을 해라. 전문사이트는 열정적인 사람들을 모을 것이고 다른 방법은 없다.
 
@@ -240,7 +240,7 @@ You can always comment on your own posts, even with 1 rep.
 
 At the high end of this reputation spectrum there is little difference between users with high reputation and ♦ moderators. That is very much intentional. We don't run Area 51. The community does.
 
-## 명성도이란?
+## 명성도란?
 
 명성도은 Area 51 커뮤니티가 당신을 얼마나 신뢰할 수 있는지를 나타내는 (아주) 대강의 수치이다. 명성도는 절대 그냥 주지 않고 당신이 무엇을 얘기하는지 다른 사람을 납득시켜서 벌 수 있다.
 
