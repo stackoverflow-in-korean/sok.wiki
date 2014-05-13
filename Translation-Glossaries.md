@@ -3,6 +3,6 @@
 영어  | 한국어
 ------------- | -------------
 reputation | 명성도
-commitment | _
+commitment | 서명
 white-label | _
 
