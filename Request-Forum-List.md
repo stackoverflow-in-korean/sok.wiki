@@ -5,3 +5,4 @@
 - [ ] [gpgstudy](http://gpgstudy.com/)
 - [ ] [gamecodi](http://www.gamecodi.com/)
 - [ ] [독립 개발자 네트워크](http://www.indidev.net/)
+- [ ] [마스터Q&A](http://www.masterqna.com/)
