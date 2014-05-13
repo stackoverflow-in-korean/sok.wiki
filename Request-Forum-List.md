@@ -8,7 +8,7 @@
 - [ ] [마스터Q&A](http://www.masterqna.com/)
 - [ ] [OSXDEV.org](http://osxdev.org/forum/index.php)
 
-## naver cafe
+## 네이버 카페
 
 - [ ] [아키텍트를 꿈꾸는 사람들](http://cafe.naver.com/architect1)
 - [ ] [맥부기](http://cafe.naver.com/mcbugi)
