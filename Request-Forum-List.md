@@ -7,6 +7,7 @@
 - [ ] [독립 개발자 네트워크](http://www.indidev.net/)
 - [ ] [마스터Q&A](http://www.masterqna.com/)
 - [ ] [OSXDEV.org](http://osxdev.org/forum/index.php)
+- [ ] [Lisp을 좋아하는 사람들의 그룹(한국 리스퍼)](https://groups.google.com/forum/?fromgroups#!forum/lisp-korea)
 
 ## 네이버 카페
 
