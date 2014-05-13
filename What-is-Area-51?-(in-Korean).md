@@ -330,3 +330,8 @@ If they're about Area 51, please ask in the Area 51 Discussion Zone. If they're 
 ## 그래도 질문이 남아있다!
 
 Area 51에 대한 질문이 있다면 Area 51 Discussion Zone에 질문을 올려라. 일반적인 Stack Exchange에 대한 질문이라면 Stack Exchange에 대한 Stack Exchange사이트인 meta.stackexchange.com가 적합하다. 두 경우 모두 당신의 질문을 이미 누가 했을 수도 있다.
+
+## 참조 링크
+
+http://meta.stackexchange.com/questions/53650/area-51-commit-percent/53733#53733
+http://discuss.area51.stackexchange.com/questions/13328/beta-launching-time
