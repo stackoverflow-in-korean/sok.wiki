@@ -8,6 +8,12 @@
 - [ ] [마스터Q&A](http://www.masterqna.com/)
 - [ ] [OSXDEV.org](http://osxdev.org/forum/index.php)
 - [ ] [Lisp을 좋아하는 사람들의 그룹(한국 리스퍼)](https://groups.google.com/forum/?fromgroups#!forum/lisp-korea)
+- [ ] [Codeigniter 한국사용자포럼](http://cikorea.net/)
+- [ ] [Laravel Korea](http://laravel-korea.org/)
+- [ ] [한국펄사용자모임](http://www.perl.or.kr/)
+- [ ] [KLDP](http://www.kldp.org/)
+- [ ] [Mozilla 한국 커뮤니티](http://forums.mozilla.or.kr/)
+- [ ] [Daum DNA 개발자 네트워크](http://dna.daum.net/)
 
 ## 네이버 카페
 
@@ -17,3 +23,17 @@
 - [ ] [Shader study](http://cafe.naver.com/shader)
 - [ ] [C언어를 배우자](http://cafe.naver.com/cafec)
 - [ ] [자바/Java/C/C++ 개발자모임](http://cafe.naver.com/javacircle)
+
+## 페이스북 그룹
+
+- [ ] [Python Korea](https://www.facebook.com/groups/pythonkorea/)
+- [ ] [스마트폰게임개발자그룹](https://www.facebook.com/groups/kmgda/)
+- [ ] [생활코딩](https://www.facebook.com/groups/codingeverybody/)
+- [ ] [undefine:D](https://www.facebook.com/groups/html5jsstudy/)
+- [ ] [Server Side Architecture Group](https://www.facebook.com/groups/serverside/)
+- [ ] [인디라! 인디게임개발자 모임](https://www.facebook.com/groups/indiera/)
+- [ ] [Amazon Web Service 한국 사용자 모임 (Korean User Group)](https://www.facebook.com/groups/189675924467773/)
+- [ ] [tidev.kr - Korea Titanium User Group](https://www.facebook.com/groups/titanium.kr/)
+- [ ] [Korea AngularJS User Group](https://www.facebook.com/groups/Korea.AngularJS.User.Group/)
+- [ ] [Daum 개발자 네트워크](https://www.facebook.com/groups/daumdna/)
+- [ ] [OpenStack Korea Group](https://www.facebook.com/groups/openstack.kr/)
