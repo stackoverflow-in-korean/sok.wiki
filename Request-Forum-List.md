@@ -14,7 +14,7 @@
 - [ ] [KLDP](http://www.kldp.org/)
 - [ ] [Mozilla 한국 커뮤니티](http://forums.mozilla.or.kr/)
 - [ ] [Daum DNA 개발자 네트워크](http://dna.daum.net/)
-- [X] [KSUG](http://www.ksug.org/) : 운영자와 협의했습니다.
+- [X] [KSUG](http://www.ksug.org/) : 운영자와 협의했습니다. - Outsider
 
 ## 네이버 카페
 
@@ -38,3 +38,4 @@
 - [ ] [Korea AngularJS User Group](https://www.facebook.com/groups/Korea.AngularJS.User.Group/)
 - [ ] [Daum 개발자 네트워크](https://www.facebook.com/groups/daumdna/)
 - [ ] [OpenStack Korea Group](https://www.facebook.com/groups/openstack.kr/)
+- [ ] [Naver D2](https://www.facebook.com/naverd2) : 커뮤니티는 아니지만 홍보 요청을 하면 도와주실듯 합니다. - Outsider
