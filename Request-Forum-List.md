@@ -14,6 +14,7 @@
 - [ ] [KLDP](http://www.kldp.org/)
 - [ ] [Mozilla 한국 커뮤니티](http://forums.mozilla.or.kr/)
 - [ ] [Daum DNA 개발자 네트워크](http://dna.daum.net/)
+- [X] [KSUG](http://www.ksug.org/) : 운영자와 협의했습니다.
 
 ## 네이버 카페
 
