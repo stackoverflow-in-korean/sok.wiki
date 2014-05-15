@@ -10,7 +10,7 @@
 - [ ] [Lisp을 좋아하는 사람들의 그룹(한국 리스퍼)](https://groups.google.com/forum/?fromgroups#!forum/lisp-korea)
 - [ ] [Codeigniter 한국사용자포럼](http://cikorea.net/)
 - [ ] [Laravel Korea](http://laravel-korea.org/)
-- [ ] [한국펄사용자모임](http://www.perl.or.kr/)
+- [ ] [한국펄사용자모임](http://www.perl.or.kr/) : 요청할 예정입니다 - lqez
 - [ ] [KLDP](http://www.kldp.org/)
 - [ ] [Mozilla 한국 커뮤니티](http://forums.mozilla.or.kr/)
 - [ ] [Daum DNA 개발자 네트워크](http://dna.daum.net/)
@@ -27,13 +27,13 @@
 
 ## 페이스북 그룹
 
-- [ ] [Python Korea](https://www.facebook.com/groups/pythonkorea/)
+- [ ] [Python Korea](https://www.facebook.com/groups/pythonkorea/) : 요청할 예정입니다 - lqez
 - [ ] [스마트폰게임개발자그룹](https://www.facebook.com/groups/kmgda/)
 - [ ] [생활코딩](https://www.facebook.com/groups/codingeverybody/)
 - [ ] [undefine:D](https://www.facebook.com/groups/html5jsstudy/)
-- [ ] [Server Side Architecture Group](https://www.facebook.com/groups/serverside/)
+- [ ] [Server Side Architecture Group](https://www.facebook.com/groups/serverside/) : 요청할 예정입니다 - lqez
 - [ ] [인디라! 인디게임개발자 모임](https://www.facebook.com/groups/indiera/)
-- [ ] [Amazon Web Service 한국 사용자 모임 (Korean User Group)](https://www.facebook.com/groups/189675924467773/)
+- [ ] [Amazon Web Service 한국 사용자 모임 (Korean User Group)](https://www.facebook.com/groups/189675924467773/) : 요청할 예정입니다 - lqez
 - [ ] [tidev.kr - Korea Titanium User Group](https://www.facebook.com/groups/titanium.kr/)
 - [ ] [Korea AngularJS User Group](https://www.facebook.com/groups/Korea.AngularJS.User.Group/)
 - [ ] [Daum 개발자 네트워크](https://www.facebook.com/groups/daumdna/)
