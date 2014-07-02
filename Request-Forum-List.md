@@ -29,7 +29,7 @@
 
 - [ ] [Python Korea](https://www.facebook.com/groups/pythonkorea/) : 요청할 예정입니다 - lqez
 - [ ] [스마트폰게임개발자그룹](https://www.facebook.com/groups/kmgda/)
-- [ ] [생활코딩](https://www.facebook.com/groups/codingeverybody/)
+- [X] [생활코딩](https://www.facebook.com/groups/codingeverybody/) : 요청했습니다 - mskimm [link](https://www.facebook.com/groups/codingeverybody/798881200152418)
 - [ ] [undefine:D](https://www.facebook.com/groups/html5jsstudy/)
 - [ ] [Server Side Architecture Group](https://www.facebook.com/groups/serverside/) : 요청할 예정입니다 - lqez
 - [ ] [인디라! 인디게임개발자 모임](https://www.facebook.com/groups/indiera/)
