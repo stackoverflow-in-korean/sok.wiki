@@ -3,6 +3,7 @@ Stackoverflow [채팅방](http://chat.stackoverflow.com/rooms/56617/stackoverflo
 ### 유저
 | 이름           | 페이지      |
 | ------------- |-------------|
+| lqez          | http://stackoverflow.com/users/366908/lqez |
 | Shin Dongho   | http://stackoverflow.com/users/475285/shin-dongho |
 | 9dan          | http://stackoverflow.com/users/558502/9dan |
 | InoS Heo      | http://stackoverflow.com/users/2930152/inos-heo |
