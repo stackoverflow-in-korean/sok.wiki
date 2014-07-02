@@ -1,7 +1,7 @@
 Stackoverflow [채팅방](http://chat.stackoverflow.com/rooms/56617/stackoverflow-in-korean)을 만들었습니다. 이곳에 오시면 현재 활동 중인 유저를 만나실 수 있습니다.
 
 ### 유저 검색
-[이 곳](http://data.stackexchange.com/stackoverflow/query/187771/top-users-by-location-korea)에서 Location에 `korea` 또는 `seoul`을 입력한 유저를 찾을 수 있습니다. 적당히 수정하시면 원하시는 결과를 얻을 수 있습니다.
+[이곳](http://data.stackexchange.com/stackoverflow/query/187771/top-users-by-location-korea)에서 Location에 `korea` 또는 `seoul`을 입력한 유저를 찾을 수 있습니다. 적당히 수정하시면 원하시는 결과를 얻을 수 있습니다.
 
 ### 활동중인 유저 (직접 입력 해주세요)
 | 이름           | 페이지      |
