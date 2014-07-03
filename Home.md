@@ -1,5 +1,6 @@
 ## 도움말
 
+- [Proposal 방문하기](https://area51.stackexchange.com/proposals/68765/stack-overflow-in-korean)
 - [SOK 취지](https://github.com/so-in-korean/sok)
 - [참여 중인 사람들](https://github.com/so-in-korean/sok/wiki/Active-Stack-Overflow-Users)
 - [참여 방법](https://github.com/so-in-korean/sok/wiki/How-to-Contribute)
