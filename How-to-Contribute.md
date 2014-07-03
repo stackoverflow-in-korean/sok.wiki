@@ -10,6 +10,7 @@
  - 10점 이상의 Example Question : 40개
 
 따라서 본 페이지를 방문해 주시는 분께서는 다음 그림을 참고하여 도움을 주시면 감사하겠습니다.
+[여기](http://area51.stackexchange.com/proposals/68765/stack-overflow-in-korean)를 방문해 주시면 됩니다.
 
 ![도움주시는 방법](http://mysqlguru.github.io/images/sok-contribute01.PNG)
 
