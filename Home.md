@@ -1,3 +1,10 @@
+## 도움말
+
 - [SOK 취지](https://github.com/so-in-korean/sok)
 - [참여 중인 사람들](https://github.com/so-in-korean/sok/wiki/Active-Stack-Overflow-Users)
 - [참여 방법](https://github.com/so-in-korean/sok/wiki/How-to-Contribute)
+
+## 현재 진행 상황
+
+- 현재 `Definition` 단계입니다. (2014/07/03 현재)
+- [참여 방법](https://github.com/so-in-korean/sok/wiki/How-to-Contribute)을 참고하시어 다음 단계로 진행할 수 있도록 도와주시면 감사하겠습니다.
