@@ -9,3 +9,11 @@
 
 - 현재 `Definition` 단계입니다. (2014/07/03 현재)
 - [참여 방법](https://github.com/so-in-korean/sok/wiki/How-to-Contribute)을 참고하시어 다음 단계로 진행할 수 있도록 도와주시면 감사하겠습니다.
+
+## 링크
+- [Proposal](http://area51.stackexchange.com/proposals/68765/stack-overflow-in-korean)
+- [Stack Overflow 채팅방](https://chat.stackoverflow.com/rooms/56617/stackoverflow-in-korean)
+- [Gihub Wiki](https://github.com/so-in-korean/sok/wiki)
+
+## 요청 관련 링크
+- [생활코딩 페이스북](https://www.facebook.com/groups/codingeverybody/798881200152418)
