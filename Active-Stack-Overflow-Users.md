@@ -6,13 +6,13 @@ Stackoverflow [채팅방](http://chat.stackoverflow.com/rooms/56617/stackoverflo
 ### 활동중인 유저 (직접 입력 해주세요)
 | 이름           | 페이지      |
 | ------------- |-------------|
-| lqez          | http://stackoverflow.com/users/366908/lqez |
-| Shin Dongho   | http://stackoverflow.com/users/475285/shin-dongho |
-| 9dan          | http://stackoverflow.com/users/558502/9dan |
-| InoS Heo      | http://stackoverflow.com/users/2930152/inos-heo |
-| mskimm        | http://stackoverflow.com/users/553095/mskimm |
-| Wonil         | http://stackoverflow.com/users/212862/wonil |
-| ohyecloudy | http://stackoverflow.com/users/1848900/ohyecloudy |
+| lqez          | http://stackoverflow.com/users/366908/lqez            |
+| Shin Dongho   | http://stackoverflow.com/users/475285/shin-dongho     |
+| 9dan          | http://stackoverflow.com/users/558502/9dan            |
+| InoS Heo      | http://stackoverflow.com/users/2930152/inos-heo       |
+| mskimm        | http://stackoverflow.com/users/553095/mskimm          |
+| Wonil         | http://stackoverflow.com/users/212862/wonil           |
+| ohyecloudy    | http://stackoverflow.com/users/1848900/ohyecloudy     |
+| Eonil         | http://stackoverflow.com/users/246776/eonil           |
 | ... | 추가해주세요 |
-
 
