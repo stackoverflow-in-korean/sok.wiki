@@ -18,3 +18,4 @@
 ## 요청 관련 링크
 - [생활코딩 페이스북](https://www.facebook.com/groups/codingeverybody/798881200152418)
 - [Database Sarang Net](http://database.sarang.net/?inc=read&aid=11540&criteria=free&subcrit=&id=&limit=20&keyword=&page=1)
+- [채팅 요청 관리](https://github.com/so-in-korean/sok/wiki/user-invitation-chat-room)
