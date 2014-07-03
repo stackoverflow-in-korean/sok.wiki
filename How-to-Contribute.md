@@ -1,9 +1,12 @@
-# 현재 진행 상황
+## 현재 진행 상황
 
 - 현재 `Definition` 단계입니다. (2014/07/03 현재)
 
+## 참여 방법
 
-# 도움 주시는 방법 (2014/7/03 현재)
+- [Stackoverflow의 채팅방](http://chat.stackoverflow.com/rooms/56617/stackoverflow-in-korean)에 오셔서 SOK 준비에 참여하실 수 있습니다.
+
+## 다음 단계를 위해 도움 주시는 방법 (2014/7/03 현재)
 
 - 다음 단계를 위해 다음의 조건을 만족해야 합니다.
  - Follower 수 : 60명
