@@ -19,7 +19,3 @@
 - [채팅 요청 관리](https://github.com/so-in-korean/sok/wiki/user-invitation-chat-room)
 - [요청 사이트 기록](https://github.com/so-in-korean/sok/wiki/Request-Forum-List)
   - 사이트에 요청 게시물 남기면 여기에 기록해 주세요.
-
-- [Database Sarang Net (2014/07/03)](http://database.sarang.net/?inc=read&aid=11540&criteria=free&subcrit=&id=&limit=20&keyword=&page=1)
-- [PHPSchool (2014/07/04)](http://www.phpschool.com/gnuboard4/bbs/board.php?bo_table=talkbox2&wr_id=1015425&page=&sfl=&stx=&sst=&sod=&spt=&page=&sca=)
-
