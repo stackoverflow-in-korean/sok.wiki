@@ -17,9 +17,6 @@
 - 20 reputation 이상의 사용자들을 초대하시면 됩니다.
  - 20 reputation 이상만 채팅방에 들어올 수 있습니다.
 
-- repuation은 계속 바뀌기 때문에 중복 초대를 완전히 없애긴 어려울 듯 합니다.
-- 따라서, 다음과 같이 순위로 관리를 할까 합니다.
-
 | 순위 | 담당자 | 초대일 |
 |------|--------|--------|
 |49~60       |InoS Heo|2014-07-03 21:07 KST|
@@ -62,9 +59,11 @@
 |511~520     | mskimm     | 2014-07-03 19:40 KST   |
 |521~530     | mskimm     | 2014-07-03 19:40 KST   |
 
-## 링크
+## 초대 링크
 
-|No|Name|Rep|Link|WebsiteUrl|담당자|
+- User 목록은 2014-07-03일의 snapshot입니다.
+
+|순위|Name|Rep|초대 Link|WebsiteUrl|담당자|
 |----|-----|-----|------|-----------|------|
 |1|falsetru|85686|[link](https://chat.stackoverflow.com/users/2225682)|||
 |2|Eonil|18829|[link](https://chat.stackoverflow.com/users/246776)|||
