@@ -3,7 +3,7 @@
 ## 독립
 
 - [ ] [gpgstudy](http://gpgstudy.com/) : 요청할 예정입니다 - ohyecloudy
-- [X] [gamecodi](http://www.gamecodi.com/) : [link](http://www.gamecodi.com/board/zboard.php?id=GAMECODI_Talkdev&no=2739&z=0)
+- [X] [gamecodi](http://www.gamecodi.com/) : [link(2014/07/04)](http://www.gamecodi.com/board/zboard.php?id=GAMECODI_Talkdev&no=2739&z=0)
 - [ ] [독립 개발자 네트워크](http://www.indidev.net/) : 요청할 예정입니다 - ohyecloudy
 - [ ] [마스터Q&A](http://www.masterqna.com/)
 - [ ] [OSXDEV.org](http://osxdev.org/forum/index.php)
@@ -15,6 +15,8 @@
 - [ ] [Mozilla 한국 커뮤니티](http://forums.mozilla.or.kr/)
 - [ ] [Daum DNA 개발자 네트워크](http://dna.daum.net/)
 - [X] [KSUG](http://www.ksug.org/) : 운영자와 협의했습니다. - Outsider
+- [X] [Database Sarang Net](http://database.sarang.net/) : [link(2014/07/03)](http://database.sarang.net/?inc=read&aid=11540&criteria=free&subcrit=&id=&limit=20&keyword=&page=1)
+- [X] [PHPSchool](http://www.phpschool.com) : [link(2014/07/04)](http://www.phpschool.com/gnuboard4/bbs/board.php?bo_table=talkbox2&wr_id=1015425&page=&sfl=&stx=&sst=&sod=&spt=&page=&sca=)
 
 ## 네이버 카페
 
