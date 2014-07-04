@@ -4,7 +4,7 @@
 - [SOK 취지](https://github.com/so-in-korean/sok)
 - [참여 중인 사람들](https://github.com/so-in-korean/sok/wiki/Active-Stack-Overflow-Users)
 - [참여 방법](https://github.com/so-in-korean/sok/wiki/How-to-Contribute)
-- [메일링 리스트](https://github.com/so-in-korean/sok/wiki/%EB%A9%94%EC%9D%BC%EB%A7%81-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
+- [메일링 리스트](https://github.com/so-in-korean/sok/wiki/%EB%A9%94%EC%9D%BC%EB%A7%81-%EB%A6%AC%EC%8A%A4%ED%8A%B8) - 최신 소식을 보내드리겠습니다.
 
 ## 현재 진행 상황
 
