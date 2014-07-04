@@ -15,4 +15,8 @@
 
 [![도움주시는 방법2](http://mysqlguru.github.io/images/sok-contribute02.PNG)](https://area51.stackexchange.com/proposals/68765/stack-overflow-in-korean)
 
+- 참고 :+1:  : 1인당 총 5번의 Upvote를 하실 수 있습니다.
+
 [![도움주시는 방법3](http://mysqlguru.github.io/images/sok-contribute03.PNG)](https://area51.stackexchange.com/proposals/68765/stack-overflow-in-korean)
+
+- 참고 : 1인당 총 5개의 샘플 질문을 올릴 수 있습니다.
