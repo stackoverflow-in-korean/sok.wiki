@@ -3,7 +3,7 @@
 ## 독립
 
 - [ ] [gpgstudy](http://gpgstudy.com/) : 요청할 예정입니다 - ohyecloudy
-- [ ] [gamecodi](http://www.gamecodi.com/) : 요청할 예정입니다 - ohyecloudy
+- [X] [gamecodi](http://www.gamecodi.com/) : [link](http://www.gamecodi.com/board/zboard.php?id=GAMECODI_Talkdev&no=2739&z=0)
 - [ ] [독립 개발자 네트워크](http://www.indidev.net/) : 요청할 예정입니다 - ohyecloudy
 - [ ] [마스터Q&A](http://www.masterqna.com/)
 - [ ] [OSXDEV.org](http://osxdev.org/forum/index.php)
