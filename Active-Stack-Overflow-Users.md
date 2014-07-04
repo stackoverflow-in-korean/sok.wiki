@@ -14,5 +14,6 @@ Stackoverflow [채팅방](http://chat.stackoverflow.com/rooms/56617/stackoverflo
 | Wonil         | http://stackoverflow.com/users/212862/wonil           |
 | ohyecloudy    | http://stackoverflow.com/users/1848900/ohyecloudy     |
 | Eonil         | http://stackoverflow.com/users/246776/eonil           |
+| minam.cho     | http://stackoverflow.com/users/2435084/minam-cho      |
 | ... | 추가해주세요 |
 
