@@ -20,3 +20,5 @@
 [![도움주시는 방법3](http://mysqlguru.github.io/images/sok-contribute03.PNG)](https://area51.stackexchange.com/proposals/68765/stack-overflow-in-korean)
 
 - 참고 : 1인당 총 5개의 샘플 질문을 올릴 수 있습니다.
+
+- [참여하러 가기](http://area51.stackexchange.com/proposals/68765/stack-overflow-in-korean)
