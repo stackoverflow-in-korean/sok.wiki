@@ -5,9 +5,11 @@
  - 최대 몇 명인지는 아직 모르는 상태
 - SOK 준비하는 분들이 초대할 사용자를 나누고 중복을 피하기 위해 본 위키 페이지에 초대 이력을 관리하도록 하겠습니다.
 
-## 초대할 User 검색
+## 초대할 User 검색 및 초대 방법
 
-- 초대할 User는 [여기](http://data.stackexchange.com/stackoverflow/query/187771/top-users-by-location-korea)에서 검색하실 수 있습니다.
+- 초대할 User는 [여기](https://github.com/so-in-korean/sok/wiki/user-invitation-chat-room#%EB%A7%81%ED%81%AC)에서 검색하실 수 있습니다.
+- `link`를 클릭 후 나오는 페이지에서 "invitation user to stackoverflow in korean"를 클릭하시면 됩니다.
+- 1분에 1명씩 초대하는 것이 효과적입니다.
 
 ## 초대 관리
 
