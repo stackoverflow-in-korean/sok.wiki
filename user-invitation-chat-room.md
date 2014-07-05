@@ -7,7 +7,7 @@
 
 ## 초대할 User 검색 및 초대 방법
 
-- 초대할 User는 [여기](https://github.com/so-in-korean/sok/wiki/user-invitation-chat-room#%EB%A7%81%ED%81%AC)에서 검색하실 수 있습니다.
+- 초대할 User는 [여기](https://github.com/so-in-korean/sok/wiki/user-invitation-chat-room#%EC%B4%88%EB%8C%80-%EB%A7%81%ED%81%AC)에서 검색하실 수 있습니다.
 - `link`를 클릭 후 나오는 페이지에서 "invitation user to stackoverflow in korean"를 클릭하시면 됩니다.
 - 1분에 1명씩 초대하는 것이 효과적입니다.
 
