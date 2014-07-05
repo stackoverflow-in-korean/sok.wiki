@@ -5,13 +5,12 @@
 ## 다음 단계를 위해 도움 주시는 방법 (2014/7/03 현재)
 
 - 다음 단계를 위해 다음의 조건을 만족해야 합니다.
- - Follower 수 : 60명
+ - Follower 수 : 60명 (2014/07/04 달성 완료)
  - 10점 이상의 Example Question : 40개
 
 따라서 본 페이지를 방문해 주시는 분께서는 다음 그림을 참고하여 도움을 주시면 감사하겠습니다.
-[여기](http://area51.stackexchange.com/proposals/68765/stack-overflow-in-korean)를 방문해 주시면 됩니다.
+참여 위치는 [제안 사이트](http://area51.stackexchange.com/proposals/68765/stack-overflow-in-korean)를 방문해 주시면 됩니다.
 
-[![도움주시는 방법1](http://mysqlguru.github.io/images/sok-contribute01.PNG)](https://area51.stackexchange.com/proposals/68765/stack-overflow-in-korean)
 
 [![도움주시는 방법2](http://mysqlguru.github.io/images/sok-contribute02.PNG)](https://area51.stackexchange.com/proposals/68765/stack-overflow-in-korean)
 
@@ -20,5 +19,7 @@
 [![도움주시는 방법3](http://mysqlguru.github.io/images/sok-contribute03.PNG)](https://area51.stackexchange.com/proposals/68765/stack-overflow-in-korean)
 
 - 참고 : 1인당 총 5개의 샘플 질문을 올릴 수 있습니다.
+
+[![도움주시는 방법1](http://mysqlguru.github.io/images/sok-contribute01.PNG)](https://area51.stackexchange.com/proposals/68765/stack-overflow-in-korean)
 
 - [참여하러 가기](http://area51.stackexchange.com/proposals/68765/stack-overflow-in-korean)
