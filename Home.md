@@ -9,7 +9,7 @@
 ## 현재 진행 상황
 
 - 현재 `Definition` 단계입니다. (2014/07/03 현재)
- - 참고 : `Definition` => `Commitment` => `Open Beta` => 사이트 개설
+ - 참고 : `Definition` => `Commitment` => `Closed Beta` => `Open Beta` => `사이트 개설`
 - [참여 방법](https://github.com/so-in-korean/sok/wiki/How-to-Contribute)을 참고하시어 다음 단계로 진행할 수 있도록 도와주시면 감사하겠습니다.
 
 ## 링크
