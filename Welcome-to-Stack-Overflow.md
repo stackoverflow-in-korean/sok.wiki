@@ -8,7 +8,7 @@ http://stackoverflow.com/tour
 
 스택 오버플로우(이하 SO)는 프로 혹은 아마추어 프로그래머들이 질문과 답변을 올릴 수 있는 사이트입니다. 
 
-[](http://note.io/1sit6rh)
+[d](http://note.io/1sit6rh)
 
 # 기존 사이트와 뭐가 다르죠?
 
