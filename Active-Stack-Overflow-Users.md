@@ -1,4 +1,4 @@
-Stackoverflow [채팅방](http://chat.stackoverflow.com/rooms/56617/stackoverflow-in-korean)을 만들었습니다. 이곳에 오시면 현재 활동 중인 유저를 만나실 수 있습니다.
+Stackoverflow [채팅](http://chat.stackoverflow.com/rooms/56617/stackoverflow-in-korean)을 만들었습니다. 이곳에 오시면 현재 활동 중인 유저를 만나실 수 있습니다.
 
 ### 유저 검색
 [여기서](http://data.stackexchange.com/stackoverflow/query/187771/top-users-by-location-korea) Location에 `korea` 또는 `seoul`을 입력한 유저를 찾을 수 있습니다. 적당히 수정하시면 원하시는 결과를 얻을 수 있습니다.
@@ -16,5 +16,6 @@ Stackoverflow [채팅방](http://chat.stackoverflow.com/rooms/56617/stackoverflo
 | Eonil         | http://stackoverflow.com/users/246776/eonil           |
 | minam.cho     | http://stackoverflow.com/users/2435084/minam-cho      |
 | wns349        | http://stackoverflow.com/users/1271541/wns349         |
+| jyoon         | http://stackoverflow.com/users/3463021/jyoon         |
 | ... | 추가해주세요 |
 
