@@ -4,11 +4,13 @@ We're a little bit different from other sites. Here's how:
 
 http://stackoverflow.com/tour
 
-Stack Overflow 가 뭐에요?
+# Stack Overflow 가 뭐에요?
 
 스택 오버플로우(이하 SO)는 프로 혹은 아마추어 프로그래머들이 질문과 답변을 올릴 수 있는 사이트입니다. 
 
-기존 사이트와 뭐가 다르죠?
+[](http://note.io/1sit6rh)
+
+# 기존 사이트와 뭐가 다르죠?
 
 고민하지 말고 질문을 올려 답을 찾으세요. 질문을 올리면 답변이 달릴겁니다. 
 
@@ -35,5 +37,4 @@ Stack Overflow 가 뭐에요?
 질문과 답변에 댓글을 달거나 수정할 수 있습니다.
 
 SO 는 모든 질문에 대해 가장 적절한 답변을 찾는 것을 목표로 하고 있습니다. 여러분이 다른 사람들이 올린 질문과 답변을 좀 더 적절하게 바꿀 수 있다면, 수정하세요.
-
 
