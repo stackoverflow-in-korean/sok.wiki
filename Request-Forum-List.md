@@ -4,7 +4,7 @@
 
 - [X] [gpgstudy](http://gpgstudy.com/) : [link(2014/07/05)](http://gpgstudy.com/news/item/1092)
 - [X] [gamecodi](http://www.gamecodi.com/) : [link(2014/07/04)](http://www.gamecodi.com/board/zboard.php?id=GAMECODI_Talkdev&no=2739&z=0)
-- [ ] [독립 개발자 네트워크](http://www.indidev.net/) : 요청할 예정입니다 - ohyecloudy
+- [X] [독립 개발자 네트워크](http://www.indidev.net/) : [link(2014/07/07](http://www.indidev.net/forum/viewtopic.php?f=2&t=424)
 - [ ] [마스터Q&A](http://www.masterqna.com/)
 - [ ] [OSXDEV.org](http://osxdev.org/forum/index.php)
 - [ ] [Lisp을 좋아하는 사람들의 그룹(한국 리스퍼)](https://groups.google.com/forum/?fromgroups#!forum/lisp-korea)
