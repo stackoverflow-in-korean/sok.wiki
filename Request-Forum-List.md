@@ -33,7 +33,7 @@
 - [ ] [스마트폰게임개발자그룹](https://www.facebook.com/groups/kmgda/)
 - [X] [생활코딩](https://www.facebook.com/groups/codingeverybody/) : [link(2014/07/01)](https://www.facebook.com/groups/codingeverybody/798881200152418)
 - [ ] [undefine:D](https://www.facebook.com/groups/html5jsstudy/)
-- [ ] [Server Side Architecture Group](https://www.facebook.com/groups/serverside/) : 요청할 예정입니다 - lqez
+- [X] [Server Side Architecture Group](https://www.facebook.com/groups/serverside/) : [link(2014/07/03)](https://www.facebook.com/groups/serverside/permalink/749488038447151/)
 - [ ] [인디라! 인디게임개발자 모임](https://www.facebook.com/groups/indiera/)
 - [ ] [Amazon Web Service 한국 사용자 모임 (Korean User Group)](https://www.facebook.com/groups/189675924467773/) : 요청할 예정입니다 - lqez
 - [ ] [tidev.kr - Korea Titanium User Group](https://www.facebook.com/groups/titanium.kr/)
