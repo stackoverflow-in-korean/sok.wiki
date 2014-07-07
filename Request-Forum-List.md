@@ -29,7 +29,7 @@
 
 ## 페이스북 그룹
 
-- [ ] [Python Korea](https://www.facebook.com/groups/pythonkorea/) : 요청할 예정입니다 - lqez
+- [X] [Python Korea](https://www.facebook.com/groups/pythonkorea/) : [link(2014/07/07)](https://www.facebook.com/groups/pythonkorea/651157184967446)
 - [ ] [스마트폰게임개발자그룹](https://www.facebook.com/groups/kmgda/)
 - [X] [생활코딩](https://www.facebook.com/groups/codingeverybody/) : [link(2014/07/01)](https://www.facebook.com/groups/codingeverybody/798881200152418)
 - [ ] [undefine:D](https://www.facebook.com/groups/html5jsstudy/)
