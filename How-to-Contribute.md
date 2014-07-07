@@ -1,7 +1,3 @@
-## 참여 방법
-
-- [Stackoverflow의 채팅방](http://chat.stackoverflow.com/rooms/56617/stackoverflow-in-korean)에 오셔서 SOK 준비에 참여하실 수 있습니다.
-
 ## 다음 단계를 위해 도움 주시는 방법 (2014/7/03 현재)
 
 - 다음 단계를 위해 다음의 조건을 만족해야 합니다.
@@ -30,3 +26,7 @@
 [![도움주시는 방법1](http://mysqlguru.github.io/images/sok-contribute01.PNG)](https://area51.stackexchange.com/proposals/68765/stack-overflow-in-korean)
 
 - [참여하러 가기](http://area51.stackexchange.com/proposals/68765/stack-overflow-in-korean)
+
+## 4. 토론 하기
+
+- [Stackoverflow의 채팅방](http://chat.stackoverflow.com/rooms/56617/stackoverflow-in-korean)에 오셔서 SOK 준비에 참여하실 수 있습니다.
