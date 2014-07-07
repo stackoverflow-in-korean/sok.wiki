@@ -7,7 +7,7 @@
 - [X] [독립 개발자 네트워크](http://www.indidev.net/) : [link(2014/07/07)](http://www.indidev.net/forum/viewtopic.php?f=2&t=424)
 - [ ] [마스터Q&A](http://www.masterqna.com/)
 - [ ] [OSXDEV.org](http://osxdev.org/forum/index.php)
-- [ ] [Lisp을 좋아하는 사람들의 그룹(한국 리스퍼)](https://groups.google.com/forum/?fromgroups#!forum/lisp-korea)
+- [X] [Lisp을 좋아하는 사람들의 그룹(한국 리스퍼)](https://groups.google.com/forum/?fromgroups#!forum/lisp-korea) : [link(2014/07/07)](https://groups.google.com/forum/?fromgroups#!topic/lisp-korea/ZVqWeqG0uNI)
 - [ ] [Codeigniter 한국사용자포럼](http://cikorea.net/)
 - [ ] [Laravel Korea](http://laravel-korea.org/)
 - [ ] [한국펄사용자모임](http://www.perl.or.kr/) : 요청할 예정입니다 - lqez
