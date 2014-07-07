@@ -16,6 +16,7 @@ Stackoverflow [채팅](http://chat.stackoverflow.com/rooms/56617/stackoverflow-i
 | Eonil         | http://stackoverflow.com/users/246776/eonil           |
 | minam.cho     | http://stackoverflow.com/users/2435084/minam-cho      |
 | wns349        | http://stackoverflow.com/users/1271541/wns349         |
-| jyoon         | http://stackoverflow.com/users/3463021/jyoon         |
+| jyoon         | http://stackoverflow.com/users/3463021/jyoon          |
+| benjamin      | http://stackoverflow.com/users/252047/benjamin        |
 | ... | 추가해주세요 |
 
