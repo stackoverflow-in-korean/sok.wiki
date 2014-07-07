@@ -1,5 +1,26 @@
-## 다음 단계를 위해 도움 주시는 방법 (2014/7/03 현재)
+## 다음 단계를 위해 도움 주시는 방법 (2014/7/07 현재)
 
+- 다음 단계를 위해 다음의 조건을 만족해야 합니다.
+ - Commitment수 : 200명 ( 진행중 )
+
+----우측 상단의 다음 단계로 가기 위한 설명 ----
+This proposal is in: 17 
+
+Commitment
+Before the site is created, it needs people to commit to use it. Right now, it's
+
+6%
+complete. When it reaches 100%, the beta will begin.
+
+▴ less info
+The commitment score is the minimum of three scores:
+
+10%21/200 committers in total6%6/100 committers with 200+ rep on any other site7%commitment score, based on committers' activity on all other sites and how old the commitment is
+
+
+---------------------------------------------------------------------
+이하는 달성된 내용입니다. 
+---------------------------------------------------------------------
 - 다음 단계를 위해 다음의 조건을 만족해야 합니다.
  - Follower 수 : 60명 (2014/07/04 달성 완료)
  - **▲10점 이상의 Example Question : 40개**
