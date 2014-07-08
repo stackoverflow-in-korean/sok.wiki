@@ -3,7 +3,7 @@
 - 다음 단계를 위해 다음의 조건을 만족해야 합니다.
  - 서명(Commitment) 200명 중 21% 진행중: 한글 스택오버플로우를 적극적으로 사용하겠다는 서명을 해주시면 우상단의 진행율이 올라갑니다.
 
-    ##### [Stackoverflow의 채팅방] (http://chat.stackoverflow.com/rooms/56617/stackoverflow-in-korean)에 오셔서 SOK 준비에 참여하실 수 있습니다.
+    ##### [Stackoverflow의 채팅방] (http://chat.stackexchange.com/rooms/15571/stackoverflow-in-korean)에 오셔서 SOK 준비에 참여하실 수 있습니다.
     ##### [스택오버플로우(Stack Overflow, 이하 SO)가 뭐죠?] (https://github.com/so-in-korean/sok/wiki/Stack-Overflow-in-Korea)에서 간단한 한글 답변을 보실 수 있습니다.
 
 --------------------------------------------------------------------- 
