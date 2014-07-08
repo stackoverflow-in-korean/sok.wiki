@@ -1,7 +1,7 @@
 ## 도움말
-
 - [Proposal 방문하기][1]
 - [SOK 취지][2]
+- [토론 하기(SE 채팅방)][9]
 - [참여 중인 사람들][3]
 - [참여 방법][4]
 - [메일링 리스트][5] - 최신 소식을 보내드리겠습니다.
@@ -15,7 +15,7 @@
 
 ## 링크
 - [Proposal][8]
-- [Stack Overflow 채팅방][9]
+- [토론 하기(SE 채팅방)][9]
 - [Gihub Wiki][10]
 
 ## 요청 관련 링크
@@ -33,7 +33,7 @@
 [7]: https://github.com/so-in-korean/sok/wiki/How-to-Contribute
 
 [8]: http://area51.stackexchange.com/proposals/68765/stack-overflow-in-korean
-[9]: https://chat.stackoverflow.com/rooms/56617/stackoverflow-in-korean
+[9]: https://chat.stackexchange.com/rooms/15571/stackoverflow-in-korean
 [10]: https://github.com/so-in-korean/sok/wiki
 
 [11]: https://github.com/so-in-korean/sok/wiki/user-invitation-chat-room
