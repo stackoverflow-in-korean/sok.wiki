@@ -29,7 +29,7 @@
 [4]: https://github.com/so-in-korean/sok/wiki/How-to-Contribute
 [5]: https://github.com/so-in-korean/sok/wiki/%EB%A9%94%EC%9D%BC%EB%A7%81-%EB%A6%AC%EC%8A%A4%ED%8A%B8
 
-[6]: https://github.com/so-in-korean/sok/wiki/Stack-Overflow-in-Korea
+[6]: https://github.com/so-in-korean/sok/wiki/Stack-Overflow-in-Korean
 [7]: https://github.com/so-in-korean/sok/wiki/How-to-Contribute
 
 [8]: http://area51.stackexchange.com/proposals/68765/stack-overflow-in-korean
