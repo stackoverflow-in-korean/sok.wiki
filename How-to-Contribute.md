@@ -4,6 +4,7 @@
  - Commitment수 : 200명 ( 진행중 )
 
     ##### [Stackoverflow의 채팅방] (http://chat.stackoverflow.com/rooms/56617/stackoverflow-in-korean)에 오셔서 SOK 준비에 참여하실 수 있습니다.
+    ##### [스택오버플로우(Stack Overflow, 이하 SO)가 뭐죠?] (https://github.com/so-in-korean/sok/wiki/Stack-Overflow-in-Korea)에서 간단한 한글 답변을 보실 수 있습니다.
 
 --------------------------------------------------------------------- 
  우측 상단의 다음 단계로 가기 위한 설명 
