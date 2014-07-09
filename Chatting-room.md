@@ -56,7 +56,7 @@ asitaru
 한글 SO가 있어서 나쁠 게 뭐가 있을까요?
 
 mskimm
-@asitaru twitter.com/aronze/status/… okjsp.net/seq/255358
+@asitaru https://twitter.com/aronze/status/486323001189613569 http://okjsp.net/seq/255358
 
 Eonil
 @asitaru 글쎄요. 저는 생각나는게 없네요. 혹시 잘 안된다고 해도 그냥 SO-like 사이트가 하나 늘어나는 것일뿐이죠.
@@ -101,7 +101,7 @@ Eonil
 베타도 열심히 하는 사람들 얼마나 있나 볼려구 하는거니까요.
 
 mskimm
-Proposal에서 채팅방으로 오는 안내가 없어 Discussion Zone에 글 남겼습니다. discuss.area51.stackexchange.…
+Proposal에서 채팅방으로 오는 안내가 없어 Discussion Zone에 글 남겼습니다. http://discuss.area51.stackexchange.com/questions/17070/lets-discuss-on-sok-채팅-참여
 
 lqez
 1989
@@ -167,7 +167,7 @@ Outsider
 
 lqez
 yst 0:24
-@Outsider: phpschool.com/sub_main/… 등을 보면
+@Outsider: http://phpschool.com/sub_main/qna_main.php 등을 보면
 
 Eonil
 사실 그런 커뮤니티가 시스템을 제대로 업그레이드해왔으면 SOK의 요우가 생기지 않았겠죠.
@@ -405,8 +405,6 @@ Shin Dongho
 yst 9:39
 채팅방에 들어올 수 없는 경우가 있다고 하기도 하고(discuss.area51.stackexchange.…채팅-참여) 채팅 내용이 정리되지 않고 흘러가는 것 같아 채팅 내용을 요약한 페이지를 추가했습니다. 누군가 임의로 요약하면 또 오해가 생길것 같아 인용을 사용했습니다. 양해 부탁드려요~ 
 
-github.com/so-in-korean/sok/…
-
 InoS Heo
 @crystal 23%는 200+ rep. 인 user 100명 이상이 commit을 해야 하는데 현재 23명만 commit된 상태입니다. (Location 설정 기준) 한국 사용자 중에서 평판도 200 이상인 분이 약 150명 정도입니다.
 그 분들 잘 설득해서 commit 기준을 모두 만족하여 100%가 되더라도 당장 beta open이 되지 않는 것이 좀 걸리는 문제입니다.
@@ -483,7 +481,7 @@ Shin Dongho
 +200 인분들이 적어서 그렇지 커밋수 자체가 많아서 수식쪽은 신경안써도 될것 같아요. +0이 1.5점, +200 이상이 1.85 점인가 될꺼에요
 @Eonil 아 위키 링크가 빠졌네요. 
 
-github.com/so-in-korean/sok/…
+https://github.com/so-in-korean/sok/wiki/Welcome-to-Stack-Overflow
 
 Eonil
 그럼 튜어쪽은 제가 작업해볼게요
