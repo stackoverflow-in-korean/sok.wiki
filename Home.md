@@ -17,6 +17,7 @@
 - [Proposal][8]
 - [토론 하기(SE 채팅방)][9]
 - [Gihub Wiki][10]
+- [History][13]
 
 ## 요청 관련 링크
 - [채팅 요청 관리 (2014/07/06 완료)][11]
@@ -38,3 +39,4 @@
 
 [11]: https://github.com/so-in-korean/sok/wiki/user-invitation-chat-room
 [12]: https://github.com/so-in-korean/sok/wiki/Request-Forum-List
+[13]: https://github.com/so-in-korean/sok/wiki/history
