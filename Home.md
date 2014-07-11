@@ -15,8 +15,8 @@
 
 ## 링크
 - [Proposal][8]
-- [토론 하기(SE 채팅방)][9]
-- [Gihub Wiki][10]
+- [토론 하기(StackExchange 채팅방)][9]
+- [Github Wiki][10]
 - [History][13]
 
 ## 요청 관련 링크
