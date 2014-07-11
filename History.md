@@ -1,6 +1,6 @@
 | 일시(UTC) | Event   | 비고 |
 |----------|-------  |------|
-|  ?             | 1차 제안 | Definition 단계에서 실패 |
-| May 12 at 7:16 | 2차 제안 | |
-| Jul  7 at 8:34 | Definition Phase 통과 | 148 followers, 10+ 40개 질문 |
-| Jul  7 at 8:34 | Commitment Phase 시작 |  |
+| Oct 17, 2013 | [1차 제안](http://area51.stackexchange.com/proposals/54441/stack-overflow-in-korean) | Definition 단계에서 실패 via [KLDP](https://kldp.org/node/110607#comment-599340) |
+| May 12 at 7:16, 2014 | [2차 제안](http://area51.stackexchange.com/proposals/68765/stack-overflow-in-korean) | |
+| Jul  7 at 8:34, 2014 | Definition Phase 통과 | 148 followers, 10+ 40개 질문 |
+| Jul  7 at 8:34, 2014 | Commitment Phase 시작 |  |
