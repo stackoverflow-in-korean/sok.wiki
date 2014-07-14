@@ -7,6 +7,8 @@ Stack Exchange © 2014 블로그 컨텐트와 팟캐스트들은 Creative Common
 
 ***
 
+# 세계의 스택 오버플로우
+
 2011년 4월 7일 [Joel Spolsky](http://blog.stackoverflow.com/author/spolsky/) 씀
 
 스택 오버플로우 미팅 이벤트가 세계적으로 100개 이상의 도시에서 진행되는 것을 보게 되어 기쁩니다. 여기에 미팅이 진행되는 장소입니다.
@@ -56,7 +58,6 @@ Stack Exchange © 2014 블로그 컨텐트와 팟캐스트들은 Creative Common
 
 
 제 생각에, 가장 가치있는 지역 언어판은 한국어판과 일본어판이 될 것입니다. 이들 국가들은 대규모의 프로그래머 커뮤니티가 존재하지만, 영문판 Stack Overflow는 명백하게 이들에게 충분한 도움을 주지 못하고 있습니다. 하지만 우리는 직관이 아니라 여러분의 요구에 의해 이것을 할 것입니다. 비-영어판 Stack Overflow 버전은 여러분들이 얼마나 이를 원하는지 우리에게 알려줄 때에만 가능합니다. 만약 당신이 다른 언어를 구사하고, 해당 언어로 이루어진 세계가 Stack Exchange로 혜택을 받을 수 있다고 생각한다면 이를 [Area 51](http://area51.stackexchange.com/)에 제안해주세요. 만약 당신이 유용하게 번창할 수 있는 다른 언어판 커뮤니티에 대한 아이디어나, 제안, 또는 도움을 주고 싶다면, 언제든지 [meta.stackoverflow.com](http://meta.stackoverflow.com/)로 가져와 주세요. 우리는 듣고 있습니다!
-
 
 
 
