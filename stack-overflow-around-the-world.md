@@ -1,4 +1,5 @@
-원문: http://blog.stackoverflow.com/2011/04/stack-overflow-around-the-world/
+원문: http://blog.stackoverflow.com/2011/04/stack-overflow-around-the-world
+
 번역: https://github.com/Eonil/SOKSupport/wiki/세계의-스택-오버플로우
 
 번역: Eonil
