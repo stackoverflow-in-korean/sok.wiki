@@ -17,7 +17,7 @@ Stack Exchange © 2014 블로그 컨텐트와 팟캐스트들은 Creative Common
 
 > 스택 오버플로우는 여러분에 의해 운영됩니다! 만약 스택 오버플로우 운영을 돕고 싶다면, 먼저 평판이 필요합니다. 평판은 커뮤니티가 당신을 얼마나 신뢰하는지에 대한 (아주) 대략적인 측정치입니다. 평판은 절대로 그냥 주어지지 않으며, 당신이 말하는 것에 대해 다른 스택 오버플로우 사용자들을 설득할 때에만 얻을 수 있습니다.
 
-우리는 [스택 익스체인지 네트워크](http://stackexchange.com/sites) 엔진은 거의 스스로 정화(self-regulating)되도록 되어 있는데, 이는 시스템의 모든 조정(moderation) 비용을 보통의 일반 사용자들 수천명의 아주 작은 도움(contribute)으로 분할하는 방식입니다. 구체적으로는 [평판별 권한](http://blog.stackoverflow.com/2010/10/membership-has-its-privileges/)에 따라:
+우리는 [스택 익스체인지 네트워크](http://stackexchange.com/sites) 엔진아 거의 스스로 정화(self-regulating)되도록 만들었는데, 이는 시스템의 모든 조정(moderation) 비용을 보통의 일반 사용자들 수천명의 아주 작은 도움(contribute)으로 분할하는 방식입니다. 구체적으로는 [평판별 권한](http://blog.stackoverflow.com/2010/10/membership-has-its-privileges/)에 따라:
 
 - 15 평판의 사용자들은 포스트에 표시(flag, 역주: 조정 요청 신호)할 수 있습니다.
 - 500 평판의 사용자들은 신규 사용자들의 포스팅을 리뷰할 수 있습니다.
