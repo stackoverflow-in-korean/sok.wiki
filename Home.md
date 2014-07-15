@@ -13,6 +13,12 @@
  - 참고 : `Definition` => `Commitment` => `Closed Beta` => `Open Beta` => `사이트 개설`
 - [SOK][6]에 공감하신다면 [참여 방법][7]을 참고하시어 다음 단계로 진행할 수 있도록 도와주시면 감사하겠습니다.
 
+## 참고 자료
+
+[조정의 이론](A-Theory-of-Moderation) (Jeff씨가 SO의 평판 시스템이 어떻게 작동하는지에 대해 설명합니다.)
+[세계의 스택 오버플로우](Stack-Overflow-Around-the-World) (Joel씨가 외국어판 SO에 대해 설명합니다.)
+
+
 ## 링크
 - [Proposal][8]
 - [토론 하기(Stack Exchange 채팅방)][9]
