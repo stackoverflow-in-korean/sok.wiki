@@ -6,5 +6,5 @@
 | upvote     | 추천   | |
 | downvote   | 비추천 | |
 | moderator  | 조정자, 중재자, 모더레이터 | operator나 coordinator라는 직책이 따로 있으므로 `운영자`로 통칭하는 것은 맞지 않다고 봄 |
-| coordinator | 코디네이터 | |
+| coordinator | 코디네이터 | (의견주세요) |
 
