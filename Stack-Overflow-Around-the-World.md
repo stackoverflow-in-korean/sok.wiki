@@ -1,6 +1,6 @@
 원문: http://blog.stackoverflow.com/2011/04/stack-overflow-around-the-world
 
-번역: Eonil
+번역: Eonil, 2014/07/14
 
 Stack Exchange © 2014 블로그 컨텐트와 팟캐스트들은 Creative Commons Attribution-Noncommercial-Share Alike 3.0 United States License에 의해 사용이 허가되었습니다.
 
