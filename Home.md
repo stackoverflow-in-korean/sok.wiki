@@ -15,8 +15,8 @@
 
 ## 참고 자료
 
-- [조정의 이론](A-Theory-of-Moderation) (Jeff씨가 SO의 평판 시스템이 어떻게 작동하는지에 대해 설명합니다.)
-- [세계의 스택 오버플로우](Stack-Overflow-Around-the-World) (Joel씨가 외국어판 SO에 대해 설명합니다.)
+- [조정의 이론](A-Theory-of-Moderation) (2009, Jeff씨가 SO의 평판 시스템이 어떻게 작동하는지에 대해 설명합니다.)
+- [세계의 스택 오버플로우](Stack-Overflow-Around-the-World) (2011, Joel씨가 외국어판 SO에 대해 설명합니다.)
 
 
 ## 링크
