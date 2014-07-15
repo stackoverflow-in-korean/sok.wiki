@@ -10,7 +10,7 @@ Stack Exchange © 2014 블로그 컨텐트와 팟캐스트들은 Creative Common
 ====
 2009년 5월 17일, [Jeff Atwood](http://blog.stackoverflow.com/author/admin/) 씀.
 
-우리는 커뮤니티 (자체) 조정(moderation) 기능을 깊이 믿고 있습니다. 이것이 왜 우리가 [일시적인 조정](http://blog.stackoverflow.com/2010/07/moderator-pro-tempore/)만을 수행하고, 이상적으로는 우리 네트워크 내의 모든 사이트에 [민주적인 투표로 당선된 커뮤니티 조정자](http://blog.stackoverflow.com/2010/12/stack-exchange-moderator-elections-begin/)를 약속하는 이유입니다.
+우리는 커뮤니티 조정(moderation) 기능을 깊이 믿고 있습니다. 이것이 왜 우리가 [일시적인 조정](http://blog.stackoverflow.com/2010/07/moderator-pro-tempore/)만을 수행하고, 이상적으로는 우리 네트워크 내의 모든 사이트에 [민주적인 투표로 당선된 커뮤니티 조정자](http://blog.stackoverflow.com/2010/12/stack-exchange-moderator-elections-begin/)를 약속하는 이유입니다.
 
 
 2008년 중반의 [스택 오버플로우 FAQ](http://stackoverflow.com/faq)의 첫번째 버전에서부터, 우리의 목표는 언제나 권력을 커뮤니티로 돌려주는 것이었습니다.
