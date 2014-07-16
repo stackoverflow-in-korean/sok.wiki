@@ -1,5 +1,36 @@
 [채팅방 입장](http://chat.stackexchange.com/rooms/15571/stackoverflow-in-korean)
 
+# 2014.07.16
+
+Mitch Goshorn
+963
+안녕하세요~ 오늘은 SE Area 51에 새로운 한국어 페이지를 다시 제안했습니다. 그런 사이트는 잘 나오면 한국어를 잘 하시는 분이 필요합니다. 그래서 SOK 관심 있는 분이 한국어 SE 페이지를 지지하면 도움이 많이 되서 부탁드립니다. 그리고 거기에서 예 문제를 제안하고 다른 사람은 그 예 문제를 +1하면 랩을 받을 수 있어서 SOK도 도울 수 있습니다. 링크: http://area51.stackexchange.com/proposals/74083/korean-language-and-usage?referrer=aITGyqvBjeIRFZcmJbYg6Q2
+감사합니다
+
+ikh
+Sat 19:46
+이야.. 이게 막 제안된지 얼마 되지도 않은 듯 한데 벌써 29% commitment이군요.. (비록 그리 활동은 안했지만 ㅎ;) follow 버튼을 누를 때만 해도 반신반의 (아니 사실 안될 것 같은 느낌이 더 있었습니다만..) 했는데 정말 뭉치면 안돼는게 없는 듯 합니다
+
+ikh
+1852
+Sat 23:13
+@InoSHeo 엉엉.. ㅜㅜ 지금 buddy block 알고리즘 짜면서 한창 벌레잡고 잇습니다 휴일이란 게 있어서 살죠 ㅜㅜ
+으음? http://discuss.area51.stackexchange.com/questions/17127/lets-keep-this-proposal-alive 이게 왜 Stack Overflow (in Korean) 글의 discussion이 되있죠? 이건 Korean Language의 discussion 아닌가요? 그냥 링크만 걸려져 있으면 discussion으로 치는건가..
+
+Mitch Goshorn
+Sat 23:40
+맞습니다. 그 글의 SOK에 가는 링크를 들어 있으니까 SOK discussion에도 나타납니다.
+
+mskimm
+Sun 16:03
+[참여하기](https://area51.stackexchange.com/proposals/68765/stack-overflow-in-korean) | [SOK란?](https://github.com/so-in-korean/sok/wiki/Stack-Overflow-in-Korea) | [위키](https://github.com/so-in-korean/sok/wiki) | [메일링가입](https://github.com/so-in-korean/sok/wiki/메일링-리스트)
+(removed)
+[7월 1일 이후 SO에 한 번이라도 접속한 한국어 사용 유저(추정)](http://data.stackexchange.com/stackoverflow/query/206635)
+
+Eonil
+Sun 16:57
+조엘이 2011년에 블로그에 쓴 글을 번역하였습니다. https://github.com/Eonil/SOKSupport/wiki/
+
 # 2014.07.11
 
 InoS Heo
