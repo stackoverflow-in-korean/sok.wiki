@@ -6,6 +6,8 @@
     ##### [Stackoverflow의 채팅방] (http://chat.stackexchange.com/rooms/15571/stackoverflow-in-korean)에 오셔서 SOK 준비에 참여하실 수 있습니다.
     ##### [스택오버플로우(Stack Overflow, 이하 SO)가 뭐죠?] (https://github.com/so-in-korean/sok/wiki/Stack-Overflow-in-Korea)에서 간단한 한글 답변을 보실 수 있습니다.
 
+- [참여하러 가기](http://area51.stackexchange.com/proposals/68765/stack-overflow-in-korean)
+
 --------------------------------------------------------------------- 
  우측 상단의 다음 단계로 가기 위한 설명 
 --------------------------------------------------------------------- 
@@ -34,7 +36,7 @@ The commitment score is the minimum of three scores:
 
 따라서 본 페이지를 방문해 주시는 분께서는 다음 그림을 참고하여 도움을 주시면 감사하겠습니다.
 
-- [참여하러 가기](http://area51.stackexchange.com/proposals/68765/stack-overflow-in-korean)
+
 
 ## 1. Upvote(▲클릭) 하기
 
