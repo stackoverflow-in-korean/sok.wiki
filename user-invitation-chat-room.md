@@ -24,18 +24,18 @@
 |164|Jaehyun|205|[초대하기](https://chat.stackoverflow.com/users/2142354)|7/28 09:38 KST|InoS Heo|
 |163|scari|210|[초대하기](https://chat.stackoverflow.com/users/743200)|7/28 09:38 KST|InoS Heo|
 |162|Joel Teply|211|[초대하기](https://chat.stackoverflow.com/users/1060382)|7/28 09:38 KST|InoS Heo|
-|161|Newkie|216|[초대하기](https://chat.stackoverflow.com/users/2978663)|7/28 09:38 KST|InoS Heo|
+|161|Newkie|216|[초대하기](https://chat.stackoverflow.com/users/2978663)|초대버튼 안 보임|InoS Heo|
 |160|all2one|217|[초대하기](https://chat.stackoverflow.com/users/6773)|7/28 09:38 KST|InoS Heo|
-|159|jokor7|226|[초대하기](https://chat.stackoverflow.com/users/1140192)|8/4| |
-|158|Joonhwan|244|[초대하기](https://chat.stackoverflow.com/users/884268)|8/4| |
+|159|jokor7|226|[초대하기](https://chat.stackoverflow.com/users/1140192)|7/28 09:38 KST|InoS Heo|
+|158|Joonhwan|244|[초대하기](https://chat.stackoverflow.com/users/884268)|7/28 09:38 KST|InoS Heo|
 |157|Alec Sloman|247|[초대하기](https://chat.stackoverflow.com/users/681477)|8/4| |
 |156|KJK|250|[초대하기](https://chat.stackoverflow.com/users/1265770)|8/4| |
 |155|rafael|253|[초대하기](https://chat.stackoverflow.com/users/205589)|8/4| |
-|154|booiljoung|257|[초대하기](https://chat.stackoverflow.com/users/1424117)|8/11| |
-|153|cinsk|271|[초대하기](https://chat.stackoverflow.com/users/478991)|8/11| |
-|152|Jin Kwon|290|[초대하기](https://chat.stackoverflow.com/users/335326)|8/11| |
-|151|Joseph Lee|291|[초대하기](https://chat.stackoverflow.com/users/1890624)|8/11| |
-|150|bistros|300|[초대하기](https://chat.stackoverflow.com/users/2462408)|8/11| |
+|154|booiljoung|257|[초대하기](https://chat.stackoverflow.com/users/1424117)|8/4| |
+|153|cinsk|271|[초대하기](https://chat.stackoverflow.com/users/478991)|8/4| |
+|152|Jin Kwon|290|[초대하기](https://chat.stackoverflow.com/users/335326)|| |
+|151|Joseph Lee|291|[초대하기](https://chat.stackoverflow.com/users/1890624)|| |
+|150|bistros|300|[초대하기](https://chat.stackoverflow.com/users/2462408)|| |
 |149|Raskal|301|[초대하기](https://chat.stackoverflow.com/users/427058)|| |
 |148|Cafe Coder|303|[초대하기](https://chat.stackoverflow.com/users/2184393)|| |
 |147|lancif|308|[초대하기](https://chat.stackoverflow.com/users/1995675)|| |
