@@ -25,7 +25,7 @@
 |163|scari|210|[초대하기](https://chat.stackoverflow.com/users/743200)|7/28| |
 |162|Joel Teply|211|[초대하기](https://chat.stackoverflow.com/users/1060382)|7/28| |
 |161|Newkie|216|[초대하기](https://chat.stackoverflow.com/users/2978663)|7/28| |
-|160|all2one|217|[초대하기](https://chat.stackoverflow.com/users/6773)| |7/28|
+|160|all2one|217|[초대하기](https://chat.stackoverflow.com/users/6773)|7/28||
 |159|jokor7|226|[초대하기](https://chat.stackoverflow.com/users/1140192)|8/4| |
 |158|Joonhwan|244|[초대하기](https://chat.stackoverflow.com/users/884268)|8/4| |
 |157|Alec Sloman|247|[초대하기](https://chat.stackoverflow.com/users/681477)|8/4| |
@@ -36,41 +36,39 @@
 |152|Jin Kwon|290|[초대하기](https://chat.stackoverflow.com/users/335326)|8/11| |
 |151|Joseph Lee|291|[초대하기](https://chat.stackoverflow.com/users/1890624)|8/11| |
 |150|bistros|300|[초대하기](https://chat.stackoverflow.com/users/2462408)|8/11| |
-|149|Raskal|301|[초대하기](https://chat.stackoverflow.com/users/427058)|8/18| |
-|148|Cafe Coder|303|[초대하기](https://chat.stackoverflow.com/users/2184393)|8/18| |
-|147|lancif|308|[초대하기](https://chat.stackoverflow.com/users/1995675)|8/18| |
-|146|Lee Jae Beom|310|[초대하기](https://chat.stackoverflow.com/users/226962)|8/18| |
-|145|imays|314|[초대하기](https://chat.stackoverflow.com/users/169165)|8/18| |
-|144|JPT|314|[초대하기](https://chat.stackoverflow.com/users/643217)|8/25| |
-|143|Justin Megawarne|315|[초대하기](https://chat.stackoverflow.com/users/713516)|8/25| |
-|142|vadimvolk|316|[초대하기](https://chat.stackoverflow.com/users/2893110)|8/25| |
-|141|gentlejo|319|[초대하기](https://chat.stackoverflow.com/users/889158)|8/25| |
-|140|yoonchee|321|[초대하기](https://chat.stackoverflow.com/users/1956733)|8/25| |
-|139|Steven Jiang|324|[초대하기](https://chat.stackoverflow.com/users/1151665)|9/1| |
-|138|moon6pence|327|[초대하기](https://chat.stackoverflow.com/users/731304)|9/1| |
-|137|IvoryCirrus|329|[초대하기](https://chat.stackoverflow.com/users/988667)|9/1| |
-|136|Outsider|338|[초대하기](https://chat.stackoverflow.com/users/518864)|9/1| |
-|135|Laurent|341|[초대하기](https://chat.stackoverflow.com/users/1128999)|9/1| |
-|134|cwyang|341|[초대하기](https://chat.stackoverflow.com/users/380676)|9/8| |
-|133|dskim|347|[초대하기](https://chat.stackoverflow.com/users/1780308)|9/8| |
-|131|theWook|350|[초대하기](https://chat.stackoverflow.com/users/541620)|9/8| |
-|132|Kakitori|350|[초대하기](https://chat.stackoverflow.com/users/3736926)|9/8| |
-|130|Hoon|353|[초대하기](https://chat.stackoverflow.com/users/1290203)|9/8| |
-|129|inherithandle|360|[초대하기](https://chat.stackoverflow.com/users/1889192)|9/15| |
-|128|C. Lee|360|[초대하기](https://chat.stackoverflow.com/users/332370)|9/15| |
-|127|Metaphox|363|[초대하기](https://chat.stackoverflow.com/users/57973)|9/15| |
-|126|Yasir Malik|364|[초대하기](https://chat.stackoverflow.com/users/2038513)|9/15| |
-|125|Rastko|365|[초대하기](https://chat.stackoverflow.com/users/1673211)|9/15| |
-|124|minorblend|365|[초대하기](https://chat.stackoverflow.com/users/578193)|9/22| |
-|123|manutd|371|[초대하기](https://chat.stackoverflow.com/users/693179)|9/22| |
-|122|Hyunjun Kim|374|[초대하기](https://chat.stackoverflow.com/users/1101388)|9/22| |
-|121|Prodikl|379|[초대하기](https://chat.stackoverflow.com/users/1920847)|9/22| |
-|120|seapy|391|[초대하기](https://chat.stackoverflow.com/users/397457)|9/22| |
-|119|Jiyong Park|399|[초대하기](https://chat.stackoverflow.com/users/760423)|9/29| |
-|118|Seung-hyup Lee|399|[초대하기](https://chat.stackoverflow.com/users/1455538)|9/29| |
-|117|zihado|400|[초대하기](https://chat.stackoverflow.com/users/224296)|9/29| |
-|116|sevity|408|[초대하기](https://chat.stackoverflow.com/users/208397)|9/29| |
-|115|jyoon|415|[초대하기](https://chat.stackoverflow.com/users/3463021)|9/29| |
+|149|Raskal|301|[초대하기](https://chat.stackoverflow.com/users/427058)|| |
+|148|Cafe Coder|303|[초대하기](https://chat.stackoverflow.com/users/2184393)|| |
+|147|lancif|308|[초대하기](https://chat.stackoverflow.com/users/1995675)|| |
+|146|Lee Jae Beom|310|[초대하기](https://chat.stackoverflow.com/users/226962)|| |
+|145|imays|314|[초대하기](https://chat.stackoverflow.com/users/169165)|| |
+|144|JPT|314|[초대하기](https://chat.stackoverflow.com/users/643217)|| |
+|143|Justin Megawarne|315|[초대하기](https://chat.stackoverflow.com/users/713516)|| |
+|142|vadimvolk|316|[초대하기](https://chat.stackoverflow.com/users/2893110)|| |
+|141|gentlejo|319|[초대하기](https://chat.stackoverflow.com/users/889158)|| |
+|140|yoonchee|321|[초대하기](https://chat.stackoverflow.com/users/1956733)|| |
+|139|Steven Jiang|324|[초대하기](https://chat.stackoverflow.com/users/1151665)|| |
+|138|moon6pence|327|[초대하기](https://chat.stackoverflow.com/users/731304)|| |
+|137|IvoryCirrus|329|[초대하기](https://chat.stackoverflow.com/users/988667)|| |
+|135|Laurent|341|[초대하기](https://chat.stackoverflow.com/users/1128999)|| |
+|134|cwyang|341|[초대하기](https://chat.stackoverflow.com/users/380676)|| |
+|133|dskim|347|[초대하기](https://chat.stackoverflow.com/users/1780308)|| |
+|131|theWook|350|[초대하기](https://chat.stackoverflow.com/users/541620)|| |
+|132|Kakitori|350|[초대하기](https://chat.stackoverflow.com/users/3736926)|| |
+|130|Hoon|353|[초대하기](https://chat.stackoverflow.com/users/1290203)|| |
+|129|inherithandle|360|[초대하기](https://chat.stackoverflow.com/users/1889192)|| |
+|128|C. Lee|360|[초대하기](https://chat.stackoverflow.com/users/332370)|| |
+|127|Metaphox|363|[초대하기](https://chat.stackoverflow.com/users/57973)|| |
+|126|Yasir Malik|364|[초대하기](https://chat.stackoverflow.com/users/2038513)|| |
+|125|Rastko|365|[초대하기](https://chat.stackoverflow.com/users/1673211)|| |
+|123|manutd|371|[초대하기](https://chat.stackoverflow.com/users/693179)|| |
+|122|Hyunjun Kim|374|[초대하기](https://chat.stackoverflow.com/users/1101388)|| |
+|121|Prodikl|379|[초대하기](https://chat.stackoverflow.com/users/1920847)|| |
+|120|seapy|391|[초대하기](https://chat.stackoverflow.com/users/397457)|| |
+|119|Jiyong Park|399|[초대하기](https://chat.stackoverflow.com/users/760423)|| |
+|118|Seung-hyup Lee|399|[초대하기](https://chat.stackoverflow.com/users/1455538)|| |
+|117|zihado|400|[초대하기](https://chat.stackoverflow.com/users/224296)|| |
+|116|sevity|408|[초대하기](https://chat.stackoverflow.com/users/208397)|| |
+|115|jyoon|415|[초대하기](https://chat.stackoverflow.com/users/3463021)|| |
 |113|Mylen|416|[초대하기](https://chat.stackoverflow.com/users/1819355)| | |
 |114|curtisblackwell|416|[초대하기](https://chat.stackoverflow.com/users/1378927)| | |
 |112|ssut|421|[초대하기](https://chat.stackoverflow.com/users/3352865)| | |
@@ -86,14 +84,11 @@
 |102|oksk|467|[초대하기](https://chat.stackoverflow.com/users/276836)| | |
 |101|wolle|481|[초대하기](https://chat.stackoverflow.com/users/643556)| | |
 |100|Whiteship|489|[초대하기](https://chat.stackoverflow.com/users/191863)| | |
-|99|Joon Hong|492|[초대하기](https://chat.stackoverflow.com/users/893945)| | |
 |98|EveryEvery|495|[초대하기](https://chat.stackoverflow.com/users/480733)| | |
 |97|asitaru|506|[초대하기](https://chat.stackoverflow.com/users/1120326)| | |
 |96|wookay|522|[초대하기](https://chat.stackoverflow.com/users/46347)| | |
 |95|jabirali|525|[초대하기](https://chat.stackoverflow.com/users/388832)| | |
 |94|Chansuk|537|[초대하기](https://chat.stackoverflow.com/users/2701725)| | |
-|93|lyomi|540|[초대하기](https://chat.stackoverflow.com/users/425943)| | |
-|92|Clarkson Jey|540|[초대하기](https://chat.stackoverflow.com/users/2198378)| | |
 |91|rischan|545|[초대하기](https://chat.stackoverflow.com/users/3070007)| | |
 |90|congliu|549|[초대하기](https://chat.stackoverflow.com/users/1850858)| | |
 |89|Ray Yun|551|[초대하기](https://chat.stackoverflow.com/users/259228)| | |
@@ -119,11 +114,8 @@
 |69|Kyokook Hwang|721|[초대하기](https://chat.stackoverflow.com/users/579236)| | |
 |68|J.J. Kim|729|[초대하기](https://chat.stackoverflow.com/users/828952)| | |
 |67|James Duffy|740|[초대하기](https://chat.stackoverflow.com/users/2589715)| | |
-|66|wns349|743|[초대하기](https://chat.stackoverflow.com/users/1271541)| | |
-|65|Heejin|758|[초대하기](https://chat.stackoverflow.com/users/961314)| | |
 |64|l46kok|762|[초대하기](https://chat.stackoverflow.com/users/1455529)| | |
 |63|DevEight|770|[초대하기](https://chat.stackoverflow.com/users/300664)| | |
-|62|cahn|782|[초대하기](https://chat.stackoverflow.com/users/2570853)| | |
 |61|jAckOdE|784|[초대하기](https://chat.stackoverflow.com/users/737585)| | |
 |60|Chan Le|838|[초대하기](https://chat.stackoverflow.com/users/604159)| | |
 |59|kim taeyun|852|[초대하기](https://chat.stackoverflow.com/users/464689)| | |
@@ -141,7 +133,6 @@
 |47|Sang|1188|[초대하기](https://chat.stackoverflow.com/users/1112917)| | |
 |46|Yeonho|1210|[초대하기](https://chat.stackoverflow.com/users/312462)| | |
 |45|jhyap|1230|[초대하기](https://chat.stackoverflow.com/users/2028195)| | |
-|44|kingori|1256|[초대하기](https://chat.stackoverflow.com/users/676215)| | |
 |43|Jinbom Heo|1276|[초대하기](https://chat.stackoverflow.com/users/505345)| | |
 |42|alones|1278|[초대하기](https://chat.stackoverflow.com/users/360057)| | |
 |41|Eye|1309|[초대하기](https://chat.stackoverflow.com/users/556678)| | |
@@ -149,30 +140,20 @@
 |39|Mason|1347|[초대하기](https://chat.stackoverflow.com/users/325880)| | |
 |38|Youngjae|1360|[초대하기](https://chat.stackoverflow.com/users/361100)| | |
 |37|Yohanes Khosiawan 溫멨뀍黎?|1482|[초대하기](https://chat.stackoverflow.com/users/500452)| | |
-|36|Wonil|1499|[초대하기](https://chat.stackoverflow.com/users/212862)| | |
 |35|ChangUZ|1508|[초대하기](https://chat.stackoverflow.com/users/833182)| | |
 |34|Jake 'Alquimista' LEE|1586|[초대하기](https://chat.stackoverflow.com/users/1021504)| | |
 |33|Slace Diamond|1682|[초대하기](https://chat.stackoverflow.com/users/1256386)| | |
 |31|sunglim|1687|[초대하기](https://chat.stackoverflow.com/users/278235)| | |
 |32|acattle|1687|[초대하기](https://chat.stackoverflow.com/users/1369712)| | |
-|30|lqez|1760|[초대하기](https://chat.stackoverflow.com/users/366908)| | |
 |29|vinayr|1867|[초대하기](https://chat.stackoverflow.com/users/1427309)| | |
-|28|ikh|1871|[초대하기](https://chat.stackoverflow.com/users/2729109)| | |
 |27|Jin-Wook Chung|2122|[초대하기](https://chat.stackoverflow.com/users/799734)| | |
-|26|9dan|2133|[초대하기](https://chat.stackoverflow.com/users/558502)| | |
 |25|Jin Kwon|2186|[초대하기](https://chat.stackoverflow.com/users/330457)| | |
-|24|Benjamin|2216|[초대하기](https://chat.stackoverflow.com/users/252047)| | |
-|23|dasony|2318|[초대하기](https://chat.stackoverflow.com/users/56995)| | |
-|22|mskimm|2465|[초대하기](https://chat.stackoverflow.com/users/553095)| | |
 |21|yeonsh|2538|[초대하기](https://chat.stackoverflow.com/users/174622)| | |
 |20|Joseph Turian|2597|[초대하기](https://chat.stackoverflow.com/users/82733)| | |
 |19|sanxiyn|2694|[초대하기](https://chat.stackoverflow.com/users/18382)| | |
 |18|InspiredJW|2825|[초대하기](https://chat.stackoverflow.com/users/877644)| | |
 |17|Yoo|3256|[초대하기](https://chat.stackoverflow.com/users/37664)| | |
-|16|Sangdol|3359|[초대하기](https://chat.stackoverflow.com/users/524588)| | |
 |15|Sushil|3720|[초대하기](https://chat.stackoverflow.com/users/2518666)| | |
-|14|InoS Heo|4252|[초대하기](https://chat.stackoverflow.com/users/2930152)| | |
-|13|ntalbs|4271|[초대하기](https://chat.stackoverflow.com/users/1513384)| | |
 |12|Leftium|4433|[초대하기](https://chat.stackoverflow.com/users/117030)| | |
 |11|Pablo|4485|[초대하기](https://chat.stackoverflow.com/users/315427)| | |
 |10|awm|4579|[초대하기](https://chat.stackoverflow.com/users/607514)| | |
@@ -182,10 +163,7 @@
 |6|bitmapdata.com|6673|[초대하기](https://chat.stackoverflow.com/users/785923)| | |
 |5|Eric Melski|8295|[초대하기](https://chat.stackoverflow.com/users/77345)| | |
 |4|bdares|10404|[초대하기](https://chat.stackoverflow.com/users/684934)| | |
-|3|Park Young-Bae|18664|[초대하기](https://chat.stackoverflow.com/users/703016)| | |
-|2|Eonil|19556|[초대하기](https://chat.stackoverflow.com/users/246776)| | |
 |1|falsetru|89421|[초대하기](https://chat.stackoverflow.com/users/2225682)| | |
-
 
 [1]: http://chat.stackoverflow.com/rooms/56617/stackoverflow-in-korean
 [2]: http://chat.stackexchange.com/rooms/15571/stackoverflow-in-korean
