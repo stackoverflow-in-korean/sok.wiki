@@ -30,7 +30,7 @@
 |158|Joonhwan|244|[초대하기](https://chat.stackoverflow.com/users/884268)|7/28 09:38 KST|InoS Heo|
 |157|Alec Sloman|247|[초대하기](https://chat.stackoverflow.com/users/681477)|8/4| |
 |156|KJK|250|[초대하기](https://chat.stackoverflow.com/users/1265770)|8/4| |
-|155|rafael|253|[초대하기](https://chat.stackoverflow.com/users/205589)|8/4| |
+|155|rafael|253|[초대하기](https://chat.stackoverflow.com/users/205589)|7/28 13:07 KST|soomong|
 |154|booiljoung|257|[초대하기](https://chat.stackoverflow.com/users/1424117)|8/4| |
 |153|cinsk|271|[초대하기](https://chat.stackoverflow.com/users/478991)|8/4| |
 |152|Jin Kwon|290|[초대하기](https://chat.stackoverflow.com/users/335326)|| |
