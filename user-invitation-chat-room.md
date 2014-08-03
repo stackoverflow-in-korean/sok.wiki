@@ -28,17 +28,17 @@
 |160|all2one|217|[초대하기](https://chat.stackoverflow.com/users/6773)|7/28 09:38 KST|InoS Heo|
 |159|jokor7|226|[초대하기](https://chat.stackoverflow.com/users/1140192)|7/28 09:38 KST|InoS Heo|
 |158|Joonhwan|244|[초대하기](https://chat.stackoverflow.com/users/884268)|7/28 09:38 KST|InoS Heo|
-|157|Alec Sloman|247|[초대하기](https://chat.stackoverflow.com/users/681477)|8/4| |
-|156|KJK|250|[초대하기](https://chat.stackoverflow.com/users/1265770)|8/4| |
+|157|Alec Sloman|247|[초대하기](https://chat.stackoverflow.com/users/681477)|8/3 13:00 KST|InoS Heo|
+|156|KJK|250|[초대하기](https://chat.stackoverflow.com/users/1265770)|8/3 13:00 KST|InoS Heo |
 |155|rafael|253|[초대하기](https://chat.stackoverflow.com/users/205589)|7/28 13:07 KST|soomong|
-|154|booiljoung|257|[초대하기](https://chat.stackoverflow.com/users/1424117)|8/4| |
-|153|cinsk|271|[초대하기](https://chat.stackoverflow.com/users/478991)|8/4| |
-|152|Jin Kwon|290|[초대하기](https://chat.stackoverflow.com/users/335326)|| |
-|151|Joseph Lee|291|[초대하기](https://chat.stackoverflow.com/users/1890624)|| |
-|150|bistros|300|[초대하기](https://chat.stackoverflow.com/users/2462408)|| |
-|149|Raskal|301|[초대하기](https://chat.stackoverflow.com/users/427058)|| |
-|148|Cafe Coder|303|[초대하기](https://chat.stackoverflow.com/users/2184393)|| |
-|147|lancif|308|[초대하기](https://chat.stackoverflow.com/users/1995675)|| |
+|154|booiljoung|257|[초대하기](https://chat.stackoverflow.com/users/1424117)|8/3 13:00 KST|InoS Heo |
+|153|cinsk|271|[초대하기](https://chat.stackoverflow.com/users/478991)|8/3 13:00 KST|InoS Heo |
+|152|Jin Kwon|290|[초대하기](https://chat.stackoverflow.com/users/335326)|8/3 13:00 KST|InoS Heo |
+|151|Joseph Lee|291|[초대하기](https://chat.stackoverflow.com/users/1890624)|8/3 13:00 KST|InoS Heo |
+|150|bistros|300|[초대하기](https://chat.stackoverflow.com/users/2462408)|8/3 13:00 KST|InoS Heo |
+|149|Raskal|301|[초대하기](https://chat.stackoverflow.com/users/427058)|8/3 13:00 KST|InoS Heo |
+|148|Cafe Coder|303|[초대하기](https://chat.stackoverflow.com/users/2184393)|8/3 13:00 KST|InoS Heo |
+|147|lancif|308|[초대하기](https://chat.stackoverflow.com/users/1995675)|8/3 13:00 KST|InoS Heo |
 |146|Lee Jae Beom|310|[초대하기](https://chat.stackoverflow.com/users/226962)|| |
 |145|imays|314|[초대하기](https://chat.stackoverflow.com/users/169165)|| |
 |144|JPT|314|[초대하기](https://chat.stackoverflow.com/users/643217)|| |
