@@ -39,10 +39,10 @@
 |149|Raskal|301|[초대하기](https://chat.stackoverflow.com/users/427058)|8/3 13:00 KST|InoS Heo |
 |148|Cafe Coder|303|[초대하기](https://chat.stackoverflow.com/users/2184393)|8/3 13:00 KST|InoS Heo |
 |147|lancif|308|[초대하기](https://chat.stackoverflow.com/users/1995675)|8/3 13:00 KST|InoS Heo |
-|146|Lee Jae Beom|310|[초대하기](https://chat.stackoverflow.com/users/226962)|8/3 13:00 KST|InoS Heo |
-|145|imays|314|[초대하기](https://chat.stackoverflow.com/users/169165)|8/3 13:00 KST|InoS Heo |
-|144|JPT|314|[초대하기](https://chat.stackoverflow.com/users/643217)|8/3 13:00 KST|InoS Heo |
-|143|Justin Megawarne|315|[초대하기](https://chat.stackoverflow.com/users/713516)|8/3 13:00 KST|InoS Heo |
+|146|Lee Jae Beom|310|[초대하기](https://chat.stackoverflow.com/users/226962)|초대버튼 안 보임|InoS Heo |
+|145|imays|314|[초대하기](https://chat.stackoverflow.com/users/169165)|초대버튼 안 보임|InoS Heo |
+|144|JPT|314|[초대하기](https://chat.stackoverflow.com/users/643217)|외국 사람 같음|InoS Heo |
+|143|Justin Megawarne|315|[초대하기](https://chat.stackoverflow.com/users/713516)|외국 사람 같음|InoS Heo |
 |142|vadimvolk|316|[초대하기](https://chat.stackoverflow.com/users/2893110)|| |
 |141|gentlejo|319|[초대하기](https://chat.stackoverflow.com/users/889158)|| |
 |140|yoonchee|321|[초대하기](https://chat.stackoverflow.com/users/1956733)|| |
