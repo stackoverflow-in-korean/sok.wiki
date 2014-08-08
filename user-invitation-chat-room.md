@@ -66,11 +66,11 @@
 |120|seapy|391|[초대하기](https://chat.stackoverflow.com/users/397457)|초대버튼 안 보임| |
 |119|Jiyong Park|399|[초대하기](https://chat.stackoverflow.com/users/760423)|초대버튼 안 보임| |
 |118|Seung-hyup Lee|399|[초대하기](https://chat.stackoverflow.com/users/1455538)|초대버튼 안 보임| |
-|117|zihado|400|[초대하기](https://chat.stackoverflow.com/users/224296)|| |
-|116|sevity|408|[초대하기](https://chat.stackoverflow.com/users/208397)|| |
-|115|jyoon|415|[초대하기](https://chat.stackoverflow.com/users/3463021)|| |
-|113|Mylen|416|[초대하기](https://chat.stackoverflow.com/users/1819355)| | |
-|114|curtisblackwell|416|[초대하기](https://chat.stackoverflow.com/users/1378927)| | |
+|117|zihado|400|[초대하기](https://chat.stackoverflow.com/users/224296)|초대버튼 안 보임| |
+|116|sevity|408|[초대하기](https://chat.stackoverflow.com/users/208397)|초대버튼 안 보임| |
+|115|jyoon|415|[초대하기](https://chat.stackoverflow.com/users/3463021)|8/8 12:44|InoS Heo|
+|113|Mylen|416|[초대하기](https://chat.stackoverflow.com/users/1819355)|8/8 12:44|InoS Heo|
+|114|curtisblackwell|416|[초대하기](https://chat.stackoverflow.com/users/1378927)|8/8 12:44|InoS Heo|
 |112|ssut|421|[초대하기](https://chat.stackoverflow.com/users/3352865)| | |
 |111|plhn|424|[초대하기](https://chat.stackoverflow.com/users/766330)| | |
 |110|Dish|424|[초대하기](https://chat.stackoverflow.com/users/1616290)| | |
