@@ -91,11 +91,11 @@
 |94|Chansuk|537|[초대하기](https://chat.stackoverflow.com/users/2701725)|초대버튼 안 보임| |
 |91|rischan|545|[초대하기](https://chat.stackoverflow.com/users/3070007)|초대버튼 안 보임| |
 |90|congliu|549|[초대하기](https://chat.stackoverflow.com/users/1850858)|초대버튼 안 보임| |
-|89|Ray Yun|551|[초대하기](https://chat.stackoverflow.com/users/259228)| | |
-|88|philipjkim|555|[초대하기](https://chat.stackoverflow.com/users/337988)| | |
-|87|Jujjuru|556|[초대하기](https://chat.stackoverflow.com/users/317044)| | |
-|86|Joshua Son|561|[초대하기](https://chat.stackoverflow.com/users/826725)| | |
-|85|Deminoth Bono|571|[초대하기](https://chat.stackoverflow.com/users/907071)| | |
+|89|Ray Yun|551|[초대하기](https://chat.stackoverflow.com/users/259228)|초대버튼 안 보임| |
+|88|philipjkim|555|[초대하기](https://chat.stackoverflow.com/users/337988)|초대버튼 안 보임| |
+|87|Jujjuru|556|[초대하기](https://chat.stackoverflow.com/users/317044)|초대버튼 안 보임| |
+|86|Joshua Son|561|[초대하기](https://chat.stackoverflow.com/users/826725)|초대버튼 안 보임| |
+|85|Deminoth Bono|571|[초대하기](https://chat.stackoverflow.com/users/907071)|초대버튼 안 보임| |
 |84|The Finest Artist|592|[초대하기](https://chat.stackoverflow.com/users/1797648)| | |
 |83|gduq|595|[초대하기](https://chat.stackoverflow.com/users/319030)| | |
 |82|Jee Seok Yoon|596|[초대하기](https://chat.stackoverflow.com/users/2558506)| | |
