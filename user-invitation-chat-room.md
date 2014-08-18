@@ -63,7 +63,7 @@
 |123|manutd|371|[초대하기](https://chat.stackoverflow.com/users/693179)|초대버튼 안 보임| |
 |122|Hyunjun Kim|374|[초대하기](https://chat.stackoverflow.com/users/1101388)|초대버튼 안 보임| |
 |121|Prodikl|379|[초대하기](https://chat.stackoverflow.com/users/1920847)|초대버튼 안 보임| |
-|120|seapy|391|[초대하기](https://chat.stackoverflow.com/users/397457)|초대버튼 안 보임| |
+|120|seapy|391|[초대하기](https://chat.stackoverflow.com/users/397457)|8/18 commit 완료| |
 |119|Jiyong Park|399|[초대하기](https://chat.stackoverflow.com/users/760423)|초대버튼 안 보임| |
 |118|Seung-hyup Lee|399|[초대하기](https://chat.stackoverflow.com/users/1455538)|초대버튼 안 보임| |
 |117|zihado|400|[초대하기](https://chat.stackoverflow.com/users/224296)|초대버튼 안 보임| |
