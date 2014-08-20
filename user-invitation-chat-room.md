@@ -111,11 +111,11 @@
 |72|azawaza|667|[초대하기](https://chat.stackoverflow.com/users/1317461)|초대버튼 안 보임| |
 |71|SLee|683|[초대하기](https://chat.stackoverflow.com/users/2169363)|2014-08-20 12:31|InoS Heo|
 |70|taggon|697|[초대하기](https://chat.stackoverflow.com/users/1257510)|2014-08-20 12:31| |
-|69|Kyokook Hwang|721|[초대하기](https://chat.stackoverflow.com/users/579236)| | |
-|68|J.J. Kim|729|[초대하기](https://chat.stackoverflow.com/users/828952)| | |
-|67|James Duffy|740|[초대하기](https://chat.stackoverflow.com/users/2589715)| | |
-|64|l46kok|762|[초대하기](https://chat.stackoverflow.com/users/1455529)| | |
-|63|DevEight|770|[초대하기](https://chat.stackoverflow.com/users/300664)| | |
+|69|Kyokook Hwang|721|[초대하기](https://chat.stackoverflow.com/users/579236)|초대버튼 안 보임| |
+|68|J.J. Kim|729|[초대하기](https://chat.stackoverflow.com/users/828952)|초대버튼 안 보임| |
+|67|James Duffy|740|[초대하기](https://chat.stackoverflow.com/users/2589715)|초대버튼 안 보임| |
+|64|l46kok|762|[초대하기](https://chat.stackoverflow.com/users/1455529)|2014-08-20 12:31| |
+|63|DevEight|770|[초대하기](https://chat.stackoverflow.com/users/300664)|초대버튼 안 보임| |
 |61|jAckOdE|784|[초대하기](https://chat.stackoverflow.com/users/737585)| | |
 |60|Chan Le|838|[초대하기](https://chat.stackoverflow.com/users/604159)| | |
 |59|kim taeyun|852|[초대하기](https://chat.stackoverflow.com/users/464689)| | |
