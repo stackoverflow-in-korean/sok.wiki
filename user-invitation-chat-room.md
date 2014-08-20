@@ -116,11 +116,11 @@
 |67|James Duffy|740|[초대하기](https://chat.stackoverflow.com/users/2589715)|초대버튼 안 보임| |
 |64|l46kok|762|[초대하기](https://chat.stackoverflow.com/users/1455529)|2014-08-20 12:31| |
 |63|DevEight|770|[초대하기](https://chat.stackoverflow.com/users/300664)|초대버튼 안 보임| |
-|61|jAckOdE|784|[초대하기](https://chat.stackoverflow.com/users/737585)| | |
-|60|Chan Le|838|[초대하기](https://chat.stackoverflow.com/users/604159)| | |
-|59|kim taeyun|852|[초대하기](https://chat.stackoverflow.com/users/464689)| | |
-|58|jeeeyul|854|[초대하기](https://chat.stackoverflow.com/users/779076)| | |
-|57|Mics|855|[초대하기](https://chat.stackoverflow.com/users/2043535)| | |
+|61|jAckOdE|784|[초대하기](https://chat.stackoverflow.com/users/737585)|초대버튼 안 보임| |
+|60|Chan Le|838|[초대하기](https://chat.stackoverflow.com/users/604159)|초대버튼 안 보임| |
+|59|kim taeyun|852|[초대하기](https://chat.stackoverflow.com/users/464689)|초대버튼 안 보임| |
+|58|jeeeyul|854|[초대하기](https://chat.stackoverflow.com/users/779076)|초대버튼 안 보임| |
+|57|Mics|855|[초대하기](https://chat.stackoverflow.com/users/2043535)|2014-08-20 12:31| |
 |56|Sergey Lost|856|[초대하기](https://chat.stackoverflow.com/users/421468)| | |
 |55|James Santiago|902|[초대하기](https://chat.stackoverflow.com/users/357124)| | |
 |54|SeungUn Ham|929|[초대하기](https://chat.stackoverflow.com/users/809671)| | |
