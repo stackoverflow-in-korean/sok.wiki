@@ -96,11 +96,11 @@
 |87|Jujjuru|556|[초대하기](https://chat.stackoverflow.com/users/317044)|초대버튼 안 보임| |
 |86|Joshua Son|561|[초대하기](https://chat.stackoverflow.com/users/826725)|초대버튼 안 보임| |
 |85|Deminoth Bono|571|[초대하기](https://chat.stackoverflow.com/users/907071)|초대버튼 안 보임| |
-|84|The Finest Artist|592|[초대하기](https://chat.stackoverflow.com/users/1797648)| | |
-|83|gduq|595|[초대하기](https://chat.stackoverflow.com/users/319030)| | |
-|82|Jee Seok Yoon|596|[초대하기](https://chat.stackoverflow.com/users/2558506)| | |
-|81|jeong|599|[초대하기](https://chat.stackoverflow.com/users/59597)| | |
-|80|Tsagadai|600|[초대하기](https://chat.stackoverflow.com/users/718278)| | |
+|84|The Finest Artist|592|[초대하기](https://chat.stackoverflow.com/users/1797648)|초대버튼 안 보임| |
+|83|gduq|595|[초대하기](https://chat.stackoverflow.com/users/319030)|초대버튼 안 보임| |
+|82|Jee Seok Yoon|596|[초대하기](https://chat.stackoverflow.com/users/2558506)|초대버튼 안 보임| |
+|81|jeong|599|[초대하기](https://chat.stackoverflow.com/users/59597)|초대버튼 안 보임| |
+|80|Tsagadai|600|[초대하기](https://chat.stackoverflow.com/users/718278)|초대버튼 안 보임| |
 |79|BBonDoo|605|[초대하기](https://chat.stackoverflow.com/users/1983061)| | |
 |78|Sanghyun Park|622|[초대하기](https://chat.stackoverflow.com/users/157816)| | |
 |77|blueiur|624|[초대하기](https://chat.stackoverflow.com/users/1513517)| | |
