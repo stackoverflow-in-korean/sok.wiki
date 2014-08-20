@@ -106,11 +106,11 @@
 |77|blueiur|624|[초대하기](https://chat.stackoverflow.com/users/1513517)|초대버튼 안 보임| |
 |76|cmcromance|628|[초대하기](https://chat.stackoverflow.com/users/536078)|초대버튼 안 보임| |
 |75|Tigris|631|[초대하기](https://chat.stackoverflow.com/users/2301685)|초대버튼 안 보임| |
-|74|Fredrick Pennachi|642|[초대하기](https://chat.stackoverflow.com/users/115060)| | |
-|73|Achimnol|647|[초대하기](https://chat.stackoverflow.com/users/122423)| | |
-|72|azawaza|667|[초대하기](https://chat.stackoverflow.com/users/1317461)| | |
-|71|SLee|683|[초대하기](https://chat.stackoverflow.com/users/2169363)| | |
-|70|taggon|697|[초대하기](https://chat.stackoverflow.com/users/1257510)| | |
+|74|Fredrick Pennachi|642|[초대하기](https://chat.stackoverflow.com/users/115060)|외쿡인| |
+|73|Achimnol|647|[초대하기](https://chat.stackoverflow.com/users/122423)|초대버튼 안 보임| |
+|72|azawaza|667|[초대하기](https://chat.stackoverflow.com/users/1317461)|초대버튼 안 보임| |
+|71|SLee|683|[초대하기](https://chat.stackoverflow.com/users/2169363)|2014-08-20 12:31|InoS Heo|
+|70|taggon|697|[초대하기](https://chat.stackoverflow.com/users/1257510)|2014-08-20 12:31| |
 |69|Kyokook Hwang|721|[초대하기](https://chat.stackoverflow.com/users/579236)| | |
 |68|J.J. Kim|729|[초대하기](https://chat.stackoverflow.com/users/828952)| | |
 |67|James Duffy|740|[초대하기](https://chat.stackoverflow.com/users/2589715)| | |
