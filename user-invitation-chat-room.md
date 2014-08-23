@@ -121,16 +121,16 @@
 |59|kim taeyun|852|[초대하기](https://chat.stackoverflow.com/users/464689)|초대버튼 안 보임| |
 |58|jeeeyul|854|[초대하기](https://chat.stackoverflow.com/users/779076)|초대버튼 안 보임| |
 |57|Mics|855|[초대하기](https://chat.stackoverflow.com/users/2043535)|2014-08-20 12:31| |
-|56|Sergey Lost|856|[초대하기](https://chat.stackoverflow.com/users/421468)| | |
-|55|James Santiago|902|[초대하기](https://chat.stackoverflow.com/users/357124)| | |
-|54|SeungUn Ham|929|[초대하기](https://chat.stackoverflow.com/users/809671)| | |
-|53|trick14|931|[초대하기](https://chat.stackoverflow.com/users/1215715)| | |
-|52|alex.veprik|1002|[초대하기](https://chat.stackoverflow.com/users/985942)| | |
-|51|CodeDreamer|1026|[초대하기](https://chat.stackoverflow.com/users/2231098)| | |
-|50|Jiho Kang|1029|[초대하기](https://chat.stackoverflow.com/users/818351)| | |
-|49|Kita|1052|[초대하기](https://chat.stackoverflow.com/users/760211)| | |
-|48|Keugyeol|1098|[초대하기](https://chat.stackoverflow.com/users/1309708)| | |
-|47|Sang|1188|[초대하기](https://chat.stackoverflow.com/users/1112917)| | |
+|56|Sergey Lost|856|[초대하기](https://chat.stackoverflow.com/users/421468)|초대버튼 안 보임| |
+|55|James Santiago|902|[초대하기](https://chat.stackoverflow.com/users/357124)|초대버튼 안 보임| |
+|54|SeungUn Ham|929|[초대하기](https://chat.stackoverflow.com/users/809671)|2014-08-23 16:30| |
+|53|trick14|931|[초대하기](https://chat.stackoverflow.com/users/1215715)|2014-08-23 16:30| |
+|52|alex.veprik|1002|[초대하기](https://chat.stackoverflow.com/users/985942)|초대버튼 안 보임| |
+|51|CodeDreamer|1026|[초대하기](https://chat.stackoverflow.com/users/2231098)|초대버튼 안 보임| |
+|50|Jiho Kang|1029|[초대하기](https://chat.stackoverflow.com/users/818351)|2014-08-23 16:30| |
+|49|Kita|1052|[초대하기](https://chat.stackoverflow.com/users/760211)|초대버튼 안 보임| |
+|48|Keugyeol|1098|[초대하기](https://chat.stackoverflow.com/users/1309708)|2014-08-23 16:30| |
+|47|Sang|1188|[초대하기](https://chat.stackoverflow.com/users/1112917)|2014-08-23 16:30| |
 |46|Yeonho|1210|[초대하기](https://chat.stackoverflow.com/users/312462)| | |
 |45|jhyap|1230|[초대하기](https://chat.stackoverflow.com/users/2028195)| | |
 |43|Jinbom Heo|1276|[초대하기](https://chat.stackoverflow.com/users/505345)| | |
