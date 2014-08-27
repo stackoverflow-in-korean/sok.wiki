@@ -131,16 +131,16 @@
 |49|Kita|1052|[초대하기](https://chat.stackoverflow.com/users/760211)|초대버튼 안 보임| |
 |48|Keugyeol|1098|[초대하기](https://chat.stackoverflow.com/users/1309708)|2014-08-23 16:30| |
 |47|Sang|1188|[초대하기](https://chat.stackoverflow.com/users/1112917)|2014-08-23 16:30| |
-|46|Yeonho|1210|[초대하기](https://chat.stackoverflow.com/users/312462)| | |
-|45|jhyap|1230|[초대하기](https://chat.stackoverflow.com/users/2028195)| | |
-|43|Jinbom Heo|1276|[초대하기](https://chat.stackoverflow.com/users/505345)| | |
-|42|alones|1278|[초대하기](https://chat.stackoverflow.com/users/360057)| | |
-|41|Eye|1309|[초대하기](https://chat.stackoverflow.com/users/556678)| | |
-|40|minhee|1335|[초대하기](https://chat.stackoverflow.com/users/383405)| | |
-|39|Mason|1347|[초대하기](https://chat.stackoverflow.com/users/325880)| | |
-|38|Youngjae|1360|[초대하기](https://chat.stackoverflow.com/users/361100)| | |
-|37|Yohanes Khosiawan 溫멨뀍黎?|1482|[초대하기](https://chat.stackoverflow.com/users/500452)| | |
-|35|ChangUZ|1508|[초대하기](https://chat.stackoverflow.com/users/833182)| | |
+|46|Yeonho|1210|[초대하기](https://chat.stackoverflow.com/users/312462)|초대버튼 안 보임| |
+|45|jhyap|1230|[초대하기](https://chat.stackoverflow.com/users/2028195)|초대버튼 안 보임| |
+|43|Jinbom Heo|1276|[초대하기](https://chat.stackoverflow.com/users/505345)|2014-08-27 10:00| |
+|42|alones|1278|[초대하기](https://chat.stackoverflow.com/users/360057)|2014-08-27 10:00| |
+|41|Eye|1309|[초대하기](https://chat.stackoverflow.com/users/556678)|2014-08-27 10:10| |
+|40|minhee|1335|[초대하기](https://chat.stackoverflow.com/users/383405)|초대버튼 안 보임| |
+|39|Mason|1347|[초대하기](https://chat.stackoverflow.com/users/325880)|2014-08-27 10:10| |
+|38|Youngjae|1360|[초대하기](https://chat.stackoverflow.com/users/361100)|2014-08-27 10:10| |
+|37|Yohanes Khosiawan 溫멨뀍黎?|1482|[초대하기](https://chat.stackoverflow.com/users/500452)|2014-08-27 10:10| |
+|35|ChangUZ|1508|[초대하기](https://chat.stackoverflow.com/users/833182)|초대버튼 안 보임| |
 |34|Jake 'Alquimista' LEE|1586|[초대하기](https://chat.stackoverflow.com/users/1021504)| | |
 |33|Slace Diamond|1682|[초대하기](https://chat.stackoverflow.com/users/1256386)| | |
 |31|sunglim|1687|[초대하기](https://chat.stackoverflow.com/users/278235)| | |
