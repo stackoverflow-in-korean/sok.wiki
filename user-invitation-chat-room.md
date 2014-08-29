@@ -141,16 +141,16 @@
 |38|Youngjae|1360|[초대하기](https://chat.stackoverflow.com/users/361100)|2014-08-27 10:10| |
 |37|Yohanes Khosiawan 溫멨뀍黎?|1482|[초대하기](https://chat.stackoverflow.com/users/500452)|2014-08-27 10:10| |
 |35|ChangUZ|1508|[초대하기](https://chat.stackoverflow.com/users/833182)|초대버튼 안 보임| |
-|34|Jake 'Alquimista' LEE|1586|[초대하기](https://chat.stackoverflow.com/users/1021504)| | |
-|33|Slace Diamond|1682|[초대하기](https://chat.stackoverflow.com/users/1256386)| | |
-|31|sunglim|1687|[초대하기](https://chat.stackoverflow.com/users/278235)| | |
-|32|acattle|1687|[초대하기](https://chat.stackoverflow.com/users/1369712)| | |
-|29|vinayr|1867|[초대하기](https://chat.stackoverflow.com/users/1427309)| | |
-|27|Jin-Wook Chung|2122|[초대하기](https://chat.stackoverflow.com/users/799734)| | |
-|25|Jin Kwon|2186|[초대하기](https://chat.stackoverflow.com/users/330457)| | |
-|21|yeonsh|2538|[초대하기](https://chat.stackoverflow.com/users/174622)| | |
-|20|Joseph Turian|2597|[초대하기](https://chat.stackoverflow.com/users/82733)| | |
-|19|sanxiyn|2694|[초대하기](https://chat.stackoverflow.com/users/18382)| | |
+|34|Jake 'Alquimista' LEE|1586|[초대하기](https://chat.stackoverflow.com/users/1021504)|2014-08-29 12:25| |
+|33|Slace Diamond|1682|[초대하기](https://chat.stackoverflow.com/users/1256386)|초대버튼 안 보임| |
+|31|sunglim|1687|[초대하기](https://chat.stackoverflow.com/users/278235)|초대버튼 안 보임| |
+|32|acattle|1687|[초대하기](https://chat.stackoverflow.com/users/1369712)|초대버튼 안 보임| |
+|29|vinayr|1867|[초대하기](https://chat.stackoverflow.com/users/1427309)|2014-08-29 12:25| |
+|27|Jin-Wook Chung|2122|[초대하기](https://chat.stackoverflow.com/users/799734)|2014-08-29 12:25| |
+|25|Jin Kwon|2186|[초대하기](https://chat.stackoverflow.com/users/330457)|초대버튼 안 보임| |
+|21|yeonsh|2538|[초대하기](https://chat.stackoverflow.com/users/174622)|2014-08-29 12:25| |
+|20|Joseph Turian|2597|[초대하기](https://chat.stackoverflow.com/users/82733)|외쿡인. 한국 근무자도 아닌 듯| |
+|19|sanxiyn|2694|[초대하기](https://chat.stackoverflow.com/users/18382)|2014-08-29 12:25| |
 |18|InspiredJW|2825|[초대하기](https://chat.stackoverflow.com/users/877644)| | |
 |17|Yoo|3256|[초대하기](https://chat.stackoverflow.com/users/37664)| | |
 |15|Sushil|3720|[초대하기](https://chat.stackoverflow.com/users/2518666)| | |
@@ -168,3 +168,4 @@
 [1]: http://chat.stackoverflow.com/rooms/56617/stackoverflow-in-korean
 [2]: http://chat.stackexchange.com/rooms/15571/stackoverflow-in-korean
 [3]: http://data.stackexchange.com/stackoverflow/query/210739/200-users-who-seem-to-speak-korean
+
