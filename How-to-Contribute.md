@@ -7,12 +7,11 @@
   글 작성 시점에 37 분이 commit을 해주신 상태입니다._
 
 - Commit 하는 방법
-  1. [Proposal 페이지](http://area51.stackexchange.com/proposals/68765/stack-overflow-in-korean)를 방문하셔서 아래 그림과 같이 commit 버튼을 누르신 후,
+  1. [Proposal 페이지](http://area51.stackexchange.com/proposals/68765/stack-overflow-in-korean)를 방문하셔서 아래 그림과 같이 commit 버튼을 누르신 후, 이 메일 기입하신 후 확인 버튼을 누릅니다.
 
     ![How to commit](https://raw.githubusercontent.com/jwChung/jwchung.github.com/master/images/HowToCommit.png)
 
-  2. 작성하신 이 메일주소로 도착한 이메일의 확인 버튼을 눌러 주시면 됩니다.
-
+  2. 작성하신 이 메일주소로 도착한 이메일의 확인 버튼을 눌러 주시면 끝이 납니다.
 ### 2014/07/07 현재
 - 다음 단계를 위해 다음의 조건을 만족해야 합니다.
  - 서명(Commitment) 200명 중 21% 진행중: 한글 스택오버플로우를 적극적으로 사용하겠다는 서명을 해주시면 우상단의 진행율이 올라갑니다.  
