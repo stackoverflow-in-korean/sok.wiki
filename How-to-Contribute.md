@@ -1,10 +1,23 @@
-## 다음 단계를 위해 도움 주시는 방법 (2014/7/07 현재)
+## 다음 단계를 위해 도움 주시는 방법
 
+### 2014/08/30 현재
+- 현 단계 Commitment에서 다음 단계 Closed Beta로 넘어가기 위해서는 아래 조건을 만족해야합니다.  
+
+  _Stack Overflow 사이트에서 활동하는 유저 중 **명성이 200 이상** 되시는 분 **100명**이 **commit**을 하여야 합           니다.  
+  글 작성 시점에 37 분이 commit을 해주신 상태입니다._
+
+- Commit 하는 방법
+  1. [Proposal 페이지](http://area51.stackexchange.com/proposals/68765/stack-overflow-in-korean)를 방문하셔서 아래 그림과 같이 commit 버튼을 누르신 후,
+
+    ![How to commit](https://raw.githubusercontent.com/jwChung/jwchung.github.com/master/images/HowToCommit.png)
+
+  2. 작성하신 이 메일주소로 도착한 이메일의 확인 버튼을 눌러 주시면 됩니다.
+
+### 2014/07/07 현재
 - 다음 단계를 위해 다음의 조건을 만족해야 합니다.
- - 서명(Commitment) 200명 중 21% 진행중: 한글 스택오버플로우를 적극적으로 사용하겠다는 서명을 해주시면 우상단의 진행율이 올라갑니다.
-
-    ##### [Stackoverflow의 채팅방] (http://chat.stackexchange.com/rooms/15571/stackoverflow-in-korean)에 오셔서 SOK 준비에 참여하실 수 있습니다.
-    ##### [스택오버플로우(Stack Overflow, 이하 SO)가 뭐죠?] (https://github.com/so-in-korean/sok/wiki/Stack-Overflow-in-Korea)에서 간단한 한글 답변을 보실 수 있습니다.
+ - 서명(Commitment) 200명 중 21% 진행중: 한글 스택오버플로우를 적극적으로 사용하겠다는 서명을 해주시면 우상단의 진행율이 올라갑니다.  
+   **[Stackoverflow의 채팅방] (http://chat.stackexchange.com/rooms/15571/stackoverflow-in-korean)에 오셔서 SOK 준비에 참여하실 수 있습니다.**  
+   **[스택오버플로우(Stack Overflow, 이하 SO)가 뭐죠?] (https://github.com/so-in-korean/sok/wiki/Stack-Overflow-in-Korea)에서 간단한 한글 답변을 보실 수 있습니다.**
 
 - [참여하러 가기](http://area51.stackexchange.com/proposals/68765/stack-overflow-in-korean)
 
