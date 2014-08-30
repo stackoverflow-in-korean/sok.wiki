@@ -12,6 +12,7 @@
     ![How to commit](https://raw.githubusercontent.com/jwChung/jwchung.github.com/master/images/HowToCommit.png)
 
   2. 작성하신 이 메일주소로 도착한 이메일의 확인 버튼을 눌러 주시면 끝이 납니다.
+
 ### 2014/07/07 현재
 - 다음 단계를 위해 다음의 조건을 만족해야 합니다.
  - 서명(Commitment) 200명 중 21% 진행중: 한글 스택오버플로우를 적극적으로 사용하겠다는 서명을 해주시면 우상단의 진행율이 올라갑니다.  
