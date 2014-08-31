@@ -151,21 +151,20 @@
 |21|yeonsh|2538|[초대하기](https://chat.stackoverflow.com/users/174622)|2014-08-29 12:25| |
 |20|Joseph Turian|2597|[초대하기](https://chat.stackoverflow.com/users/82733)|외쿡인. 한국 근무자도 아닌 듯| |
 |19|sanxiyn|2694|[초대하기](https://chat.stackoverflow.com/users/18382)|2014-08-29 12:25| |
-|18|InspiredJW|2825|[초대하기](https://chat.stackoverflow.com/users/877644)| | |
-|17|Yoo|3256|[초대하기](https://chat.stackoverflow.com/users/37664)| | |
-|15|Sushil|3720|[초대하기](https://chat.stackoverflow.com/users/2518666)| | |
-|12|Leftium|4433|[초대하기](https://chat.stackoverflow.com/users/117030)| | |
-|11|Pablo|4485|[초대하기](https://chat.stackoverflow.com/users/315427)| | |
-|10|awm|4579|[초대하기](https://chat.stackoverflow.com/users/607514)| | |
-|9|sandrstar|4807|[초대하기](https://chat.stackoverflow.com/users/657487)| | |
-|8|trustin|5014|[초대하기](https://chat.stackoverflow.com/users/55808)| | |
-|7|rightfold|6538|[초대하기](https://chat.stackoverflow.com/users/1804599)| | |
-|6|bitmapdata.com|6673|[초대하기](https://chat.stackoverflow.com/users/785923)| | |
-|5|Eric Melski|8295|[초대하기](https://chat.stackoverflow.com/users/77345)| | |
-|4|bdares|10404|[초대하기](https://chat.stackoverflow.com/users/684934)| | |
-|1|falsetru|89421|[초대하기](https://chat.stackoverflow.com/users/2225682)| | |
+|18|InspiredJW|2825|[초대하기](https://chat.stackoverflow.com/users/877644)|2014-08-31 17:33| |
+|17|Yoo|3256|[초대하기](https://chat.stackoverflow.com/users/37664)|초대버튼 없음| |
+|15|Sushil|3720|[초대하기](https://chat.stackoverflow.com/users/2518666)|2014-08-31 17:33| |
+|12|Leftium|4433|[초대하기](https://chat.stackoverflow.com/users/117030)|2014-08-31 17:33| |
+|11|Pablo|4485|[초대하기](https://chat.stackoverflow.com/users/315427)|2014-08-31 17:33| |
+|10|awm|4579|[초대하기](https://chat.stackoverflow.com/users/607514)|초대버튼 없음| |
+|9|sandrstar|4807|[초대하기](https://chat.stackoverflow.com/users/657487)|2014-08-31 17:33| |
+|8|trustin|5014|[초대하기](https://chat.stackoverflow.com/users/55808)|초대버튼 없음| |
+|7|rightfold|6538|[초대하기](https://chat.stackoverflow.com/users/1804599)|2014-08-31 17:33| |
+|6|bitmapdata.com|6673|[초대하기](https://chat.stackoverflow.com/users/785923)|초대버튼 없음| |
+|5|Eric Melski|8295|[초대하기](https://chat.stackoverflow.com/users/77345)|외쿡인| |
+|4|bdares|10404|[초대하기](https://chat.stackoverflow.com/users/684934)|초대버튼 없음| |
+|1|falsetru|89421|[초대하기](https://chat.stackoverflow.com/users/2225682)|2014-08-31 17:33| |
 
 [1]: http://chat.stackoverflow.com/rooms/56617/stackoverflow-in-korean
 [2]: http://chat.stackexchange.com/rooms/15571/stackoverflow-in-korean
 [3]: http://data.stackexchange.com/stackoverflow/query/210739/200-users-who-seem-to-speak-korean
-
