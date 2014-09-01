@@ -3,8 +3,8 @@
 ### 2014/08/30 현재
 - 현 단계 Commitment에서 다음 단계 Closed Beta로 넘어가기 위해서는 아래 조건을 만족해야합니다.  
 
-  _Stack Overflow 사이트에서 활동하는 유저 중 **명성이 200 이상** 되시는 분 **100명**이 **commit**을 하여야 합           니다.  
-  글 작성 시점에 37 분이 commit을 해주신 상태입니다._
+  _[Stack Exchange Q&A 사이트 중](http://stackexchange.com/sites) 아무 곳에서나 **명성이 200 이상** 을 획득하신 분 **100명**이 **commit**을 하여야 합           니다.  
+  글 작성 시점에 37%인 상태입니다. (37분이 위 조건에 만족)_
 
 - Commit 하는 방법
   1. [Proposal 페이지](http://area51.stackexchange.com/proposals/68765/stack-overflow-in-korean)를 방문하셔서 아래 그림과 같이 commit 버튼을 누르신 후, 이 메일 기입하신 후 확인 버튼을 누릅니다.
