@@ -53,3 +53,4 @@
 - [ ] [Daum 개발자 네트워크](https://www.facebook.com/groups/daumdna/)
 - [ ] [OpenStack Korea Group](https://www.facebook.com/groups/openstack.kr/)
 - [ ] [Naver D2](https://www.facebook.com/naverd2) : 커뮤니티는 아니지만 홍보 요청을 하면 도와주실듯 합니다. - Outsider
+- [X] [ASP.NET Korea User Group](https://www.facebook.com/groups/AspxKorea/): [link(2014/09/02)](https://www.facebook.com/groups/AspxKorea/permalink/718420874918811)
