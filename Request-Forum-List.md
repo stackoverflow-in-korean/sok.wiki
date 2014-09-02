@@ -1,6 +1,17 @@
-# 지원(도움) 요청할 포럼 리스트
+## 지원(도움) 요청할 내용 및 형식
+(미완성, 참고용으로 활용 요망)
+> Stackoverflow를 아시는 분은 많으실텐데요. Stackoverflow에서 한국어로 Q&A할 수 있는 사이트 개설을 진행 중에 있습니다.     (비슷한 예로 곧 정식 오픈 예정인 포루투칼어 사이트가 있습니다. http://pt.stackoverflow.com/)
 
-## 독립
+> 바로 사이트가 개설될 수는 없고 여러분들의 참여가 필요한 상태입니다.
+
+> 관심있는 분께서는
+  https://github.com/so-in-korean/sok/wiki/How-to-Contribute 를 참고하신 후, 
+  area51.stackexchange.com/proposals/68765/stack-overflow-in-korean 에서 참여해 주시면 감사하겠습니다.
+
+
+## 지원(도움) 요청할 포럼 리스트
+
+### 독립
 
 - [X] [gpgstudy](http://gpgstudy.com/) : [link(2014/07/05)](http://gpgstudy.com/news/item/1092)
 - [X] [gamecodi](http://www.gamecodi.com/) : [link(2014/07/04)](http://www.gamecodi.com/board/zboard.php?id=GAMECODI_Talkdev&no=2739&z=0)
@@ -19,7 +30,7 @@
 - [X] [PHPSchool](http://www.phpschool.com) : [link(2014/07/04)](http://www.phpschool.com/gnuboard4/bbs/board.php?bo_table=talkbox2&wr_id=1015425&page=&sfl=&stx=&sst=&sod=&spt=&page=&sca=)
 - [X] [훈스닷넷 커뮤니티](http://www.hoons.net/) : [link(2014/09/02)](http://www.hoons.net/Board/free/Content/65195)
 
-## 네이버 카페
+### 네이버 카페
 
 - [ ] [아키텍트를 꿈꾸는 사람들](http://cafe.naver.com/architect1)
 - [ ] [맥부기](http://cafe.naver.com/mcbugi)
@@ -28,7 +39,7 @@
 - [ ] [C언어를 배우자](http://cafe.naver.com/cafec)
 - [ ] [자바/Java/C/C++ 개발자모임](http://cafe.naver.com/javacircle)
 
-## 페이스북 그룹
+### 페이스북 그룹
 
 - [X] [Python Korea](https://www.facebook.com/groups/pythonkorea/) : [link(2014/07/07)](https://www.facebook.com/groups/pythonkorea/651157184967446)
 - [ ] [스마트폰게임개발자그룹](https://www.facebook.com/groups/kmgda/)
