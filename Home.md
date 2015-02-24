@@ -27,6 +27,7 @@
 
 ## 요청 관련 링크
 - [채팅 요청 관리 (2014/07/06 완료)][11]
+- [채팅 요청 관리 (2015 진행 중)[14]
 - [요청 사이트 기록][12]
   - 사이트에 요청 게시물 남기면 여기에 기록해 주세요.
 
@@ -46,3 +47,4 @@
 [11]: https://github.com/so-in-korean/sok/wiki/user-invitation-chat-room
 [12]: https://github.com/so-in-korean/sok/wiki/Request-Forum-List
 [13]: https://github.com/so-in-korean/sok/wiki/history
+[14]: https://github.com/stackoverflow-in-korean/sok/wiki/user-invitation-chat-room-(2015)
