@@ -85,7 +85,7 @@
 |25|DevEight|770|[초대하기](https://chat.stackoverflow.com/users/300664)|2015-02-26 20:47|ikh|
 |24|jAckOdE|784|[초대하기](https://chat.stackoverflow.com/users/737585)|2015-02-26 20:48|ikh|
 |23|Chan Le|838|[초대하기](https://chat.stackoverflow.com/users/604159)|2015-02-26 20:51|ikh|
-|22|kim taeyun|852|[초대하기](https://chat.stackoverflow.com/users/464689)||ikh|
+|22|kim taeyun|852|[초대하기](https://chat.stackoverflow.com/users/464689)|2015-02-26 21:04|ikh|
 |21|jeeeyul|854|[초대하기](https://chat.stackoverflow.com/users/779076)||ikh|
 |20|Sergey Lost|856|[초대하기](https://chat.stackoverflow.com/users/421468)||ikh|
 |19|James Santiago|902|[초대하기](https://chat.stackoverflow.com/users/357124)||ikh|
