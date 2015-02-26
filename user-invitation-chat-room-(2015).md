@@ -78,7 +78,7 @@
 |32|Tigris|631|[초대하기](https://chat.stackoverflow.com/users/2301685)||Dongho|
 |31|Fredrick Pennachi|642|[초대하기](https://chat.stackoverflow.com/users/115060)||Dongho|
 |30|Achimnol|647|[초대하기](https://chat.stackoverflow.com/users/122423)|2015-02-26 12:25|ikh|
-|29|azawaza|667|[초대하기](https://chat.stackoverflow.com/users/1317461)||ikh|
+|29|azawaza|667|[초대하기](https://chat.stackoverflow.com/users/1317461)|2015-02-26 14:33|ikh|
 |28|Kyokook Hwang|721|[초대하기](https://chat.stackoverflow.com/users/579236)||ikh|
 |27|J.J. Kim|729|[초대하기](https://chat.stackoverflow.com/users/828952)||ikh|
 |26|James Duffy|740|[초대하기](https://chat.stackoverflow.com/users/2589715)||ikh|
