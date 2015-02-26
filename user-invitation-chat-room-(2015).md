@@ -53,12 +53,12 @@
 |57|333kenshin|444|[초대하기](https://chat.stackoverflow.com/users/3044344)|150226.1247|Dongho|
 |56|Hacker Wins|455|[초대하기](https://chat.stackoverflow.com/users/1513327)|150226.1253|Dongho|
 |55|adn|467|[초대하기](https://chat.stackoverflow.com/users/424986)|150226.1257|Dongho|
-|54|oksk|467|[초대하기](https://chat.stackoverflow.com/users/276836)||Dongho|
+|54|oksk|467|[초대하기](https://chat.stackoverflow.com/users/276836)|150226.1352|Dongho|
 |53|wolle|481|[초대하기](https://chat.stackoverflow.com/users/643556)||Dongho|
-|52|asitaru|506|[초대하기](https://chat.stackoverflow.com/users/1120326)||Dongho|
-|51|wookay|522|[초대하기](https://chat.stackoverflow.com/users/46347)||Dongho|
-|50|jabirali|525|[초대하기](https://chat.stackoverflow.com/users/388832)||Dongho|
-|49|Chansuk|537|[초대하기](https://chat.stackoverflow.com/users/2701725)||Dongho|
+|52|asitaru|506|[초대하기](https://chat.stackoverflow.com/users/1120326)|150226.1356|Dongho|
+|51|wookay|522|[초대하기](https://chat.stackoverflow.com/users/46347)|150226.1358|Dongho|
+|50|jabirali|525|[초대하기](https://chat.stackoverflow.com/users/388832)|150226.1402|Dongho|
+|49|Chansuk|537|[초대하기](https://chat.stackoverflow.com/users/2701725)|150226.1404|Dongho|
 |48|rischan|545|[초대하기](https://chat.stackoverflow.com/users/3070007)||Dongho|
 |47|congliu|549|[초대하기](https://chat.stackoverflow.com/users/1850858)||Dongho|
 |46|Ray Yun|551|[초대하기](https://chat.stackoverflow.com/users/259228)||Dongho|
