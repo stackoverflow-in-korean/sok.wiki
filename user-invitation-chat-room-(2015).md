@@ -23,16 +23,16 @@
 |87|Lee Jae Beom|310|[초대하기](https://chat.stackoverflow.com/users/226962)|2015-02-26 12 KST|허정수|
 |86|imays|314|[초대하기](https://chat.stackoverflow.com/users/169165)|2015-02-26 12 KST|허정수|
 |85|JPT|314|[초대하기](https://chat.stackoverflow.com/users/643217)|2015-02-26 12 KST|허정수|
-|84|Justin Megawarne|315|[초대하기](https://chat.stackoverflow.com/users/713516)||허정수|
-|83|vadimvolk|316|[초대하기](https://chat.stackoverflow.com/users/2893110)||허정수|
-|82|gentlejo|319|[초대하기](https://chat.stackoverflow.com/users/889158)||허정수|
-|81|yoonchee|321|[초대하기](https://chat.stackoverflow.com/users/1956733)||허정수|
-|80|Steven Jiang|324|[초대하기](https://chat.stackoverflow.com/users/1151665)||허정수|
-|79|moon6pence|327|[초대하기](https://chat.stackoverflow.com/users/731304)||허정수|
-|78|IvoryCirrus|329|[초대하기](https://chat.stackoverflow.com/users/988667)||허정수|
-|77|Laurent|341|[초대하기](https://chat.stackoverflow.com/users/1128999)||허정수|
-|76|cwyang|341|[초대하기](https://chat.stackoverflow.com/users/380676)||허정수|
-|75|dskim|347|[초대하기](https://chat.stackoverflow.com/users/1780308)||허정수|
+|84|Justin Megawarne|315|[초대하기](https://chat.stackoverflow.com/users/713516)|2015-02-26 20 KST|허정수|
+|83|vadimvolk|316|[초대하기](https://chat.stackoverflow.com/users/2893110)|2015-02-26 20 KST|허정수|
+|82|gentlejo|319|[초대하기](https://chat.stackoverflow.com/users/889158)|2015-02-26 20 KST|허정수|
+|81|yoonchee|321|[초대하기](https://chat.stackoverflow.com/users/1956733)|2015-02-26 20 KST|허정수|
+|80|Steven Jiang|324|[초대하기](https://chat.stackoverflow.com/users/1151665)|2015-02-26 20 KST|허정수|
+|79|moon6pence|327|[초대하기](https://chat.stackoverflow.com/users/731304)|2015-02-26 20 KST|허정수|
+|78|IvoryCirrus|329|[초대하기](https://chat.stackoverflow.com/users/988667)|2015-02-26 20 KST|허정수|
+|77|Laurent|341|[초대하기](https://chat.stackoverflow.com/users/1128999)|2015-02-26 20 KST|허정수|
+|76|cwyang|341|[초대하기](https://chat.stackoverflow.com/users/380676)2015-02-26 20 KST||허정수|
+|75|dskim|347|[초대하기](https://chat.stackoverflow.com/users/1780308)|2015-02-26 20 KST|허정수|
 |74|theWook|350|[초대하기](https://chat.stackoverflow.com/users/541620)||허정수|
 |73|Kakitori|350|[초대하기](https://chat.stackoverflow.com/users/3736926)||허정수|
 |72|Hoon|353|[초대하기](https://chat.stackoverflow.com/users/1290203)||허정수|
