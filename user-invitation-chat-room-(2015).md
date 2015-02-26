@@ -90,7 +90,7 @@
 |20|Sergey Lost|856|[초대하기](https://chat.stackoverflow.com/users/421468)|2015-02-26 21:10|ikh|
 |19|James Santiago|902|[초대하기](https://chat.stackoverflow.com/users/357124)|2015-02-26 21:11|ikh|
 |18|alex.veprik|1002|[초대하기](https://chat.stackoverflow.com/users/985942)|2015-02-26 21:14|ikh|
-|17|CodeDreamer|1026|[초대하기](https://chat.stackoverflow.com/users/2231098)||ikh|
+|17|CodeDreamer|1026|[초대하기](https://chat.stackoverflow.com/users/2231098)|2015-02-26 22:05|ikh|
 |16|Kita|1052|[초대하기](https://chat.stackoverflow.com/users/760211)||ikh|
 |15|Yeonho|1210|[초대하기](https://chat.stackoverflow.com/users/312462)||ikh|
 |14|jhyap|1230|[초대하기](https://chat.stackoverflow.com/users/2028195)||ikh|
