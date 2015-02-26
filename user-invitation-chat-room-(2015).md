@@ -31,20 +31,20 @@
 |79|moon6pence|327|[초대하기](https://chat.stackoverflow.com/users/731304)|2015-02-26 20 KST|허정수|
 |78|IvoryCirrus|329|[초대하기](https://chat.stackoverflow.com/users/988667)|2015-02-26 20 KST|허정수|
 |77|Laurent|341|[초대하기](https://chat.stackoverflow.com/users/1128999)|2015-02-26 20 KST|허정수|
-|76|cwyang|341|[초대하기](https://chat.stackoverflow.com/users/380676)2015-02-26 20 KST||허정수|
+|76|cwyang|341|[초대하기](https://chat.stackoverflow.com/users/380676)|2015-02-26 20 KST|허정수|
 |75|dskim|347|[초대하기](https://chat.stackoverflow.com/users/1780308)|2015-02-26 20 KST|허정수|
-|74|theWook|350|[초대하기](https://chat.stackoverflow.com/users/541620)||허정수|
-|73|Kakitori|350|[초대하기](https://chat.stackoverflow.com/users/3736926)||허정수|
-|72|Hoon|353|[초대하기](https://chat.stackoverflow.com/users/1290203)||허정수|
-|71|C. Lee|360|[초대하기](https://chat.stackoverflow.com/users/332370)||허정수|
-|70|Yasir Malik|364|[초대하기](https://chat.stackoverflow.com/users/2038513)||허정수|
-|69|manutd|371|[초대하기](https://chat.stackoverflow.com/users/693179)||허정수|
+|74|theWook|350|[초대하기](https://chat.stackoverflow.com/users/541620)|2015-02-26 20 KST|허정수|
+|73|Kakitori|350|[초대하기](https://chat.stackoverflow.com/users/3736926)|2015-02-26 20 KST|허정수|
+|72|Hoon|353|[초대하기](https://chat.stackoverflow.com/users/1290203)|2015-02-26 20 KST|허정수|
+|71|C. Lee|360|[초대하기](https://chat.stackoverflow.com/users/332370)|2015-02-26 20 KST|허정수|
+|70|Yasir Malik|364|[초대하기](https://chat.stackoverflow.com/users/2038513)|2015-02-26 20 KST|허정수|
+|69|manutd|371|[초대하기](https://chat.stackoverflow.com/users/693179)|2015-02-26 20 KST|허정수|
 |68|Hyunjun Kim|374|[초대하기](https://chat.stackoverflow.com/users/1101388)||허정수|
-|67|Prodikl|379|[초대하기](https://chat.stackoverflow.com/users/1920847)||허정수|
+|67|Prodikl|379|[초대하기](https://chat.stackoverflow.com/users/1920847)|2015-02-26 20 KST|허정수|
 |66|Jiyong Park|399|[초대하기](https://chat.stackoverflow.com/users/760423)||허정수|
-|65|Seung-hyup Lee|399|[초대하기](https://chat.stackoverflow.com/users/1455538)||허정수|
-|64|zihado|400|[초대하기](https://chat.stackoverflow.com/users/224296)||허정수|
-|63|sevity|408|[초대하기](https://chat.stackoverflow.com/users/208397)||허정수|
+|65|Seung-hyup Lee|399|[초대하기](https://chat.stackoverflow.com/users/1455538)|2015-02-26 20 KST|허정수|
+|64|zihado|400|[초대하기](https://chat.stackoverflow.com/users/224296)|2015-02-26 20 KST|허정수|
+|63|sevity|408|[초대하기](https://chat.stackoverflow.com/users/208397)|2015-02-26 20 KST|허정수|
 |62|plhn|424|[초대하기](https://chat.stackoverflow.com/users/766330)|150226.1222|Dongho|
 |61|Dish|424|[초대하기](https://chat.stackoverflow.com/users/1616290)||Dongho|
 |60|Raymond Holmboe|433|[초대하기](https://chat.stackoverflow.com/users/1172996)|150226.1224|Dongho|
