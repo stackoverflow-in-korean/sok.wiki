@@ -13,16 +13,16 @@
 
 |번호|DisplayName|Reputation|초대하기 링크|초대시각|초대자|
 |---|---|---|---|---|---|
-|94|Newkie|216|[초대하기](https://chat.stackoverflow.com/users/2978663)||허정수|
-|93|Alec Sloman|247|[초대하기](https://chat.stackoverflow.com/users/681477)||허정수|
-|92|KJK|250|[초대하기](https://chat.stackoverflow.com/users/1265770)||허정수|
-|91|booiljoung|257|[초대하기](https://chat.stackoverflow.com/users/1424117)||허정수|
-|90|cinsk|271|[초대하기](https://chat.stackoverflow.com/users/478991)||허정수|
-|89|Jin Kwon|290|[초대하기](https://chat.stackoverflow.com/users/335326)||허정수|
-|88|Joseph Lee|291|[초대하기](https://chat.stackoverflow.com/users/1890624)||허정수|
-|87|Lee Jae Beom|310|[초대하기](https://chat.stackoverflow.com/users/226962)||허정수|
-|86|imays|314|[초대하기](https://chat.stackoverflow.com/users/169165)||허정수|
-|85|JPT|314|[초대하기](https://chat.stackoverflow.com/users/643217)||허정수|
+|94|Newkie|216|[초대하기](https://chat.stackoverflow.com/users/2978663)|2015-02-26 12 KST|허정수|
+|93|Alec Sloman|247|[초대하기](https://chat.stackoverflow.com/users/681477)|2015-02-26 12 KST|허정수|
+|92|KJK|250|[초대하기](https://chat.stackoverflow.com/users/1265770)|2015-02-26 12 KST|허정수|
+|91|booiljoung|257|[초대하기](https://chat.stackoverflow.com/users/1424117)|2015-02-26 12 KST|허정수|
+|90|cinsk|271|[초대하기](https://chat.stackoverflow.com/users/478991)|2015-02-26 12 KST|허정수|
+|89|Jin Kwon|290|[초대하기](https://chat.stackoverflow.com/users/335326)|2015-02-26 12 KST|허정수|
+|88|Joseph Lee|291|[초대하기](https://chat.stackoverflow.com/users/1890624)|2015-02-26 12 KST|허정수|
+|87|Lee Jae Beom|310|[초대하기](https://chat.stackoverflow.com/users/226962)|2015-02-26 12 KST|허정수|
+|86|imays|314|[초대하기](https://chat.stackoverflow.com/users/169165)|2015-02-26 12 KST|허정수|
+|85|JPT|314|[초대하기](https://chat.stackoverflow.com/users/643217)|2015-02-26 12 KST|허정수|
 |84|Justin Megawarne|315|[초대하기](https://chat.stackoverflow.com/users/713516)||허정수|
 |83|vadimvolk|316|[초대하기](https://chat.stackoverflow.com/users/2893110)||허정수|
 |82|gentlejo|319|[초대하기](https://chat.stackoverflow.com/users/889158)||허정수|
