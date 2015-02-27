@@ -103,7 +103,7 @@
 |7|Joseph Turian|2597|[초대하기](https://chat.stackoverflow.com/users/82733)|2015-02-27 11:24|ikh|
 |6|Yoo|3256|[초대하기](https://chat.stackoverflow.com/users/37664)|2015-02-27 11:27|ikh|
 |5|awm|4579|[초대하기](https://chat.stackoverflow.com/users/607514)|2015-02-27 11:28|ikh|
-|4|trustin|5014|[초대하기](https://chat.stackoverflow.com/users/55808)||ikh|
+|4|trustin|5014|[초대하기](https://chat.stackoverflow.com/users/55808)|2015-02-27 11:29|ikh|
 |3|bitmapdata.com|6673|[초대하기](https://chat.stackoverflow.com/users/785923)||ikh|
 |2|Eric Melski|8295|[초대하기](https://chat.stackoverflow.com/users/77345)||ikh|
 |1|bdares|10404|[초대하기](https://chat.stackoverflow.com/users/684934)||ikh|
