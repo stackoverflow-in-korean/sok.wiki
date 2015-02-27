@@ -97,7 +97,7 @@
 |13|minhee|1335|[초대하기](https://chat.stackoverflow.com/users/383405)|2015-02-27 11:15|ikh|
 |12|ChangUZ|1508|[초대하기](https://chat.stackoverflow.com/users/833182)|2015-02-27 11:16|ikh|
 |11|Slace Diamond|1682|[초대하기](https://chat.stackoverflow.com/users/1256386)||ikh|
-|10|sunglim|1687|[초대하기](https://chat.stackoverflow.com/users/278235)||ikh|
+|10|sunglim|1687|[초대하기](https://chat.stackoverflow.com/users/278235)|2015-02-27 11:20|ikh|
 |9|acattle|1687|[초대하기](https://chat.stackoverflow.com/users/1369712)||ikh|
 |8|Jin Kwon|2186|[초대하기](https://chat.stackoverflow.com/users/330457)||ikh|
 |7|Joseph Turian|2597|[초대하기](https://chat.stackoverflow.com/users/82733)||ikh|
