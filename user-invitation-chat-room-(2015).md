@@ -94,7 +94,7 @@
 |16|Kita|1052|[초대하기](https://chat.stackoverflow.com/users/760211)|2015-02-26 22:14|ikh|
 |15|Yeonho|1210|[초대하기](https://chat.stackoverflow.com/users/312462)|2015-02-27 11:11|ikh|
 |14|jhyap|1230|[초대하기](https://chat.stackoverflow.com/users/2028195)|2015-02-27 11:13|ikh|
-|13|minhee|1335|[초대하기](https://chat.stackoverflow.com/users/383405)||ikh|
+|13|minhee|1335|[초대하기](https://chat.stackoverflow.com/users/383405)|2015-02-27 11:15|ikh|
 |12|ChangUZ|1508|[초대하기](https://chat.stackoverflow.com/users/833182)||ikh|
 |11|Slace Diamond|1682|[초대하기](https://chat.stackoverflow.com/users/1256386)||ikh|
 |10|sunglim|1687|[초대하기](https://chat.stackoverflow.com/users/278235)||ikh|
