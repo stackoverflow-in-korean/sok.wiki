@@ -100,7 +100,7 @@
 |10|sunglim|1687|[초대하기](https://chat.stackoverflow.com/users/278235)|2015-02-27 11:20|ikh|
 |9|acattle|1687|[초대하기](https://chat.stackoverflow.com/users/1369712)|2015-02-27 11:23|ikh|
 |8|Jin Kwon|2186|[초대하기](https://chat.stackoverflow.com/users/330457)||ikh|
-|7|Joseph Turian|2597|[초대하기](https://chat.stackoverflow.com/users/82733)||ikh|
+|7|Joseph Turian|2597|[초대하기](https://chat.stackoverflow.com/users/82733)|2015-02-27 11:24|ikh|
 |6|Yoo|3256|[초대하기](https://chat.stackoverflow.com/users/37664)||ikh|
 |5|awm|4579|[초대하기](https://chat.stackoverflow.com/users/607514)||ikh|
 |4|trustin|5014|[초대하기](https://chat.stackoverflow.com/users/55808)||ikh|
