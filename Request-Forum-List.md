@@ -33,6 +33,7 @@
 - [ ] [안드로이드 펍](http://www.androidpub.com/devfree)
 - [ ] [안드로이드사이드](http://www.androidside.com)
 - [ ] [이상한모임](https://weirdmeetup.slack.com/)
+- [ ] [딴지일보 개발당](http://www.ddanzi.com/index.php?mid=devclub)
 
 ### 네이버 카페
 
