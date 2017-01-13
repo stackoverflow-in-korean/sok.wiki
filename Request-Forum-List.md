@@ -29,6 +29,10 @@
 - [X] [Database Sarang Net](http://database.sarang.net/) : [link(2014/07/03)](http://database.sarang.net/?inc=read&aid=11540&criteria=free&subcrit=&id=&limit=20&keyword=&page=1)
 - [X] [PHPSchool](http://www.phpschool.com) : [link(2014/07/04)](http://www.phpschool.com/gnuboard4/bbs/board.php?bo_table=talkbox2&wr_id=1015425&page=&sfl=&stx=&sst=&sod=&spt=&page=&sca=)
 - [X] [훈스닷넷 커뮤니티](http://www.hoons.net/) : [link(2014/09/02)](http://www.hoons.net/Board/free/Content/65195)
+- [ ] [클리앙 앱개발자당](http://www.clien.net/cs2/bbs/board.php?bo_table=cm_app)
+- [ ] [안드로이드 펍](http://www.androidpub.com/devfree)
+- [ ] [안드로이드사이드](http://www.androidside.com)
+- [ ] [이상한모임](https://weirdmeetup.slack.com/)
 
 ### 네이버 카페
 
